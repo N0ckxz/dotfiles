@@ -1,0 +1,22 @@
+{
+	"id": "job_mvzjxqsf_61b56912",
+	"kind": "visual",
+	"chatId": "chat_mvlwpmbz_f83b3b50",
+	"toolCallId": "call_dd4d9bdd9ea34a6f8353b0f0",
+	"input": {
+		"brief": "Diagrama del montaje completo del experimento de doble rendija de Young, mostrando cómo se forman las franjas en la pantalla.\n\nElementos (pantalla de 900x560, fondo blanco):\n\n1. A la izquierda (x ≈ 120 px), la barrera: un rectángulo vertical delgado gris oscuro, con dos rendijas (aberturas) alineadas verticalmente, separadas una distancia pequeña. Etiquétalas \"S1\" (arriba) y \"S2\" (abajo). Marca la separación con una flecha doble vertical y la etiqueta \"d\".\n\n2. Desde el punto medio de la barrera, una línea discontinua horizontal hacia la derecha: el \"eje central\". Etiquétala.\n\n3. A la derecha (x ≈ 720 px), una franja vertical ancha que representa la pantalla, etiquetada \"pantalla\".\n\n4. Entre la barrera y la pantalla, una flecha horizontal doble por debajo del eje central, con la etiqueta \"L\" (distancia barrera-pantalla).\n\n5. Sobre la pantalla, dibuja el patrón de franjas como bandas verticales alternadas (anchas, unas claras/amarillas y otras oscuras), centradas en el eje:\n   - una banda brillante centrada exactamente en el eje central, etiquetada \"máximo central (m = 0)\";\n   - a cada lado, simétricamente: banda oscura, banda brillante, banda oscura. Las bandas se van haciendo ligeramente menos brillantes hacia los bordes.\n\n6. Marca sobre la pantalla, a la derecha, la distancia desde el eje central hasta el primer máximo por encima: una llave o flecha vertical con la etiqueta \"y₁\".\n\n7. Marca también la separación entre dos máximos consecutivos: una segunda flecha vertical más pequeña, a la derecha de la anterior, etiquetada \"Δy\".\n\n8. Etiqueta los máximos superiores con \"m = 1\", \"m = 2\" y los inferiores con \"m = −1\", \"m = −2\" (la numeración inferior puede ser pequeña).\n\nEstilo: esquemático y limpio, tipo pizarra; barrera y pantalla en gris oscuro, eje central como línea discontinua negra, etiquetas en negro, franjas brillantes en amarillo claro y oscuras en gris. Sin sombras ni adornos. Texto en español, sans-serif claro."
+	},
+	"status": "error",
+	"activity": "failed",
+	"createdAt": "2026-11-02T17:47:45.759Z",
+	"updatedAt": "2026-11-04T02:42:49.932Z",
+	"error": "FAILED: the maker crashed — 429: {\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemini-2.5-flash-lite is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing\"}}",
+	"result": {
+		"svg": "",
+		"notes": "FAILED: the maker crashed — 429: {\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemini-2.5-flash-lite is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing\"}}"
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

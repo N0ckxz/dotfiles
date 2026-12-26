@@ -1,0 +1,22 @@
+{
+	"id": "job_mw1ihl2j_a433823f",
+	"kind": "visual",
+	"chatId": "chat_mvlwpmbz_f83b3b50",
+	"toolCallId": "call-fc2f5e07-50c7-4235-a222-6f7618146fe8",
+	"input": {
+		"brief": "Un solo diagrama esquemático, geometría de la doble rendija de Young. Fondo blanco, 900x520.\n\nDesde la izquierda:\n- Barrera vertical: rectángulo delgado gris oscuro, altura completa. Dos aberturas (rendijas) marcadas con puntos negros grandes: S1 (arriba) y S2 (abajo). Etiquetas \"S1\" y \"S2\" a la izquierda de la barrera. Flecha doble vertical entre S1 y S2 con la etiqueta \"d\".\n- Del punto medio entre S1 y S2 sale una línea discontinua horizontal hacia la derecha, hasta cerca del borde. Etiqueta \"eje central\" debajo de esa línea, a media distancia.\n- En el borde derecho, línea vertical gruesa y clara, etiquetada \"pantalla\" arriba.\n- Punto negro grande sobre la pantalla, por encima del eje central. Etiqueta \"P\".\n- Dos rectas finas desde S1 hasta P y desde S2 hasta P.\n- Arco pequeño de ángulo justo a la derecha del punto medio de la barrera, entre el eje central y la recta S1–P. Etiqueta \"θ\" junto al arco.\n- Desde S2, una perpendicular que corta a la recta S1–P: punto de corte marcado como \"A\" con un punto, y símbolo de ángulo recto en A.\n- El segmento A–S1 en línea gruesa azul, etiquetado \"Δx = d·sen θ\".\n- Nota pequeña abajo a la izquierda: \"L >> d, los rayos son casi paralelos\".\n\nEsquemático, tipo pizarra. Español, sans-serif."
+	},
+	"status": "error",
+	"activity": "failed",
+	"createdAt": "2026-11-04T02:42:44.587Z",
+	"updatedAt": "2026-11-04T02:55:19.072Z",
+	"error": "FAILED: the maker crashed — Provider finish_reason: error",
+	"result": {
+		"svg": "",
+		"notes": "FAILED: the maker crashed — Provider finish_reason: error"
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

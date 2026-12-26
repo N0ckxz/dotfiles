@@ -1,0 +1,22 @@
+{
+	"id": "job_mvzjxqs2_4c0bc2d3",
+	"kind": "visual",
+	"chatId": "chat_mvlwpmbz_f83b3b50",
+	"toolCallId": "call_9d4ea19b2f394b948e5732b3",
+	"input": {
+		"brief": "Diagrama de la geometría de la diferencia de camino en el experimento de doble rendija de Young.\n\nElementos (pantalla de 900x520, fondo blanco):\n\n1. A la izquierda, una barrera vertical: un rectángulo delgado (gris oscuro) que va de arriba a abajo del dibujo. En él hay dos rendijas (pequeñas aberturas) alineadas verticalmente. La rendija superior se marca S1 y la inferior S2. Entre S1 y S2 se dibuja una llave o flecha doble vertical con la etiqueta \"d\" (separación entre rendijas).\n\n2. Desde el punto medio entre S1 y S2 sale una línea discontinua horizontal hacia la derecha, hasta el borde: es el \"eje central\". Etiqueta \"eje central\" cerca de la línea.\n\n3. A la derecha, una línea vertical gruesa y clara que representa la pantalla, etiquetada \"pantalla\".\n\n4. Sobre la pantalla, un punto P situado por encima del eje central. Dibuja un punto negro grande y etiquétalo \"P\".\n\n5. Dos rayos delgados: uno desde S1 hasta P y otro desde S2 hasta P. Deben verse claramente como dos rectas distintas que convergen en P.\n\n6. Dibuja el ángulo θ en la barrera, entre el eje central y la dirección del rayo hacia P: un pequeño arco justo a la derecha del punto medio de la barrera, entre el eje central y el rayo. Etiqueta \"θ\" junto al arco.\n\n7. Construcción del triángulo: desde S2 baja una perpendicular que corta al rayo que va de S1 a P. Llama A al punto de corte. Marca el ángulo recto en A con el símbolo de escuadra.\n\n8. Resalta con línea gruesa de color (azul) el segmento entre A y S1, y etiquétalo \"Δx = d·sen θ\".\n\n9. Añade una nota pequeña en el margen inferior: \"los dos rayos son prácticamente paralelos porque la pantalla está muy lejos (L ≫ d)\".\n\nEstilo: esquemático, limpio, tipo pizarra; líneas negras finas, gris para la barrera, azul para Δx, rojo para θ y el punto P. Sin sombras ni adornos. Texto en español, tipografía sans-serif clara."
+	},
+	"status": "error",
+	"activity": "failed",
+	"createdAt": "2026-11-02T17:47:45.746Z",
+	"updatedAt": "2026-11-04T02:42:49.931Z",
+	"error": "FAILED: the maker crashed — 429: {\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemini-2.5-flash-lite is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing\"}}",
+	"result": {
+		"svg": "",
+		"notes": "FAILED: the maker crashed — 429: {\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemini-2.5-flash-lite is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing\"}}"
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

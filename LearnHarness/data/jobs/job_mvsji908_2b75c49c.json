@@ -1,0 +1,22 @@
+{
+	"id": "job_mvsji908_2b75c49c",
+	"kind": "visual",
+	"chatId": "chat_mvrf5qd4_dc258057",
+	"toolCallId": "chatcmpl-tool-95fc5edc9841b940",
+	"input": {
+		"brief": "A clean, minimal math-textbook figure on white background showing one smooth increasing curve y=f(x) over an interval [a,b] on the x-axis.\n\nElements:\n1. Coordinate axes: horizontal x-axis, vertical y-axis, with arrowheads, labeled \"x\" and \"y\". Tick marks at a and b on the x-axis, labeled \"a\" and \"b\".\n2. A smooth curve (e.g. shaped like a gentle cubic, no sharp corners) drawn from x=a to x=b, extending slightly beyond both.\n3. Point A = (a, f(a)) and point B = (b, f(b)) marked with filled dots on the curve.\n4. A straight SECANT line passing through A and B, extended a bit past both. Color it blue. Label near it: \"secante — ritmo promedio\" and below it the formula \"m = [f(b) − f(a)] / (b − a)\".\n5. An interior point C on the curve (roughly at x = 0.55(b−a)+a), marked with a filled dot. A TANGENT line touching the curve only at C, extended a bit. Color it red/orange. Label near it: \"tangente — ritmo instantáneo\" and \"m = f'(c)\".\n6. Optionally a faint dashed vertical line from C down to the x-axis with \"c\" labeled.\n\nStyle: thin precise strokes, two accent colors (blue for secant, red for tangent), black axes and curve, sans-serif labels, generous white space. No grid clutter. Make sure the secant clearly cuts through the curve at two points while the tangent touches at exactly one point. Keep all text legible and not overlapping the lines."
+	},
+	"status": "error",
+	"activity": "failed",
+	"createdAt": "2026-10-28T20:01:19.640Z",
+	"updatedAt": "2026-10-28T20:11:10.026Z",
+	"error": "FAILED: the maker crashed — 429: {\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemini-2.5-flash-lite is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing\"}}",
+	"result": {
+		"svg": "",
+		"notes": "FAILED: the maker crashed — 429: {\"message\":\"Provider returned error\",\"code\":429,\"metadata\":{\"raw\":\"google/gemini-2.5-flash-lite is temporarily rate-limited upstream. Please retry shortly, or add your own key to accumulate your rate limits: https://openrouter.ai/settings/integrations\",\"provider_name\":\"Google AI Studio\",\"is_byok\":false,\"provider_error_code\":\"429\",\"limit_source\":\"upstream_provider_shared_pool\",\"remedy_hint\":\"Retry shortly, add your own provider key (https://openrouter.ai/settings/integrations), or route to another provider with provider routing: https://openrouter.ai/docs/features/provider-routing\"}}"
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

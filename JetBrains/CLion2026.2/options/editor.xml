@@ -1,0 +1,67 @@
+<application>
+  <component name="BackendCodeEditorApplicationSettings">
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Applicability/=Live/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Applicability/=Surround/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Description/@EntryValue" value="Indexed for(;;) loop" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Field/=INDEX/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Field/=INDEX/Expression/@EntryValue" value="suggestIndexVariable()" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Field/=INDEX/InitialRange/@EntryValue" value="0" type="int" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Field/=UPPER_005FBOUND/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Field/=UPPER_005FBOUND/Expression/@EntryValue" value="" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Field/=UPPER_005FBOUND/InitialRange/@EntryValue" value="0" type="int" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Metadata/=MigratedFromClassic/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Reformat/@EntryValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Scope/=09F76A5DF9AA4E5D8621F81C3A48790F/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Scope/=09F76A5DF9AA4E5D8621F81C3A48790F/Type/@EntryValue" value="InCppCompoundStatement" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Shortcut/@EntryValue" value="for" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/ShortenQualifiedReferences/@EntryValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=13426FA13A5B422C9FBDDBE060FE99C8/Text/@EntryValue" value="for (int $INDEX$ = 0; $INDEX$ &lt; $UPPER_BOUND$; ++$INDEX$) {&#10;  $END$&#10;}" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Applicability/=Live/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Applicability/=Surround/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Description/@EntryValue" value="Iterate range (C++11)" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Field/=AUTO_005FTYPE/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Field/=AUTO_005FTYPE/Expression/@EntryValue" value="suggestVariableType()" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Field/=AUTO_005FTYPE/InitialRange/@EntryValue" value="0" type="int" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Field/=CONTAINER/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Field/=CONTAINER/Expression/@EntryValue" value="enumerableVariable()" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Field/=CONTAINER/InitialRange/@EntryValue" value="0" type="int" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Field/=VAR/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Field/=VAR/Expression/@EntryValue" value="suggestVariableName()" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Field/=VAR/InitialRange/@EntryValue" value="0" type="int" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Metadata/=MigratedFromClassic/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Reformat/@EntryValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Scope/=FA129B24874546A98CD79773A975129B/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Scope/=FA129B24874546A98CD79773A975129B/Type/@EntryValue" value="InCppCompoundStatement" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Shortcut/@EntryValue" value="iter" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/ShortenQualifiedReferences/@EntryValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=7BAD4119980B44A9ACD3E0813AB6F0D4/Text/@EntryValue" value="for ($AUTO_TYPE$ $VAR$ : $CONTAINER$) {&#10;  $END$&#10;}" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Applicability/=Live/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Applicability/=Surround/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Description/@EntryValue" value="Iterate using begin/end member functions" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Field/=CONTAINER/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Field/=CONTAINER/Expression/@EntryValue" value="enumerableVariable()" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Field/=CONTAINER/InitialRange/@EntryValue" value="0" type="int" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Field/=ITER/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Field/=ITER/Expression/@EntryValue" value="suggestVariableName()" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Field/=ITER/InitialRange/@EntryValue" value="0" type="int" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Field/=ITER_005FTYPE/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Field/=ITER_005FTYPE/Expression/@EntryValue" value="guessExpectedType()" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Field/=ITER_005FTYPE/InitialRange/@EntryValue" value="-1" type="int" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Metadata/=MigratedFromClassic/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Reformat/@EntryValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Scope/=04E843B1F92844DD9B73F4FE9D35107C/@KeyIndexDefined" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Scope/=04E843B1F92844DD9B73F4FE9D35107C/Type/@EntryValue" value="InCppCompoundStatement" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Shortcut/@EntryValue" value="itit" type="string" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/ShortenQualifiedReferences/@EntryValue" value="true" type="bool" />
+    <option name="/Default/PatternsAndTemplates/LiveTemplates/Template/=E7839CAAE3C94DAD977CEAC9FA3E74C6/Text/@EntryValue" value="for ($ITER_TYPE$ $ITER$ = $CONTAINER$.begin(); $ITER$ != $CONTAINER$.end(); ++$ITER$) {&#10;  $END$&#10;}" type="string" />
+  </component>
+  <component name="CodeInsightSettings">
+    <option name="AUTO_POPUP_JAVADOC_INFO" value="true" />
+  </component>
+  <component name="InlineCompletionOnboarding">
+    <option name="onboardingFinished" value="true" />
+  </component>
+</application>

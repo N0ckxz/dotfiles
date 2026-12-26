@@ -1,0 +1,12 @@
+<application>
+  <component name="Debug Profiles">
+    <debug-profiles>
+      <debug-profile>
+        <option name="id" value="68f05e3b-a1af-4613-8481-63c39f1f3611" />
+        <option name="type" value="gdb" />
+        <option name="name" value="GDB" />
+        <settings />
+      </debug-profile>
+    </debug-profiles>
+  </component>
+</application>

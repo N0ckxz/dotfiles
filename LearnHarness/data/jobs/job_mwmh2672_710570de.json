@@ -1,0 +1,79 @@
+{
+	"id": "job_mwmh2672_710570de",
+	"kind": "pdf",
+	"chatId": "chat_mvrf5qd4_dc258057",
+	"toolCallId": "call_7887f7ccb7d64f1a8e6a7ede",
+	"input": {
+		"path": "Documents/College/04 - Cálculo/Pre parcial 3er corte.pdf",
+		"question": "Lista y describe TODOS los ejercicios y, sobre todo, los TIPOS de ejercicio de este pre-parcial. Para cada uno: el enunciado exacto (con las fórmulas tal cual aparecen), qué pide, y qué técnica/tema pone a prueba (por ejemplo: Teorema de Rolle, Teorema del Valor Medio, graficar con primera/segunda derivada, optimización, razones de cambio relacionadas, regla de L'Hôpital, antiderivadas, continuidad/diferenciabilidad). Indica también el número total de ejercicios, el encabezado/instrucciones generales, y cualquier punto o tema que se repita. Soy un profesor preparando a un alumno para este examen en 2 horas y necesito saber exactamente qué tipos de problema hay que practicar."
+	},
+	"status": "done",
+	"activity": "finished",
+	"createdAt": "2026-11-18T18:45:55.550Z",
+	"updatedAt": "2026-11-18T18:51:16.295Z",
+	"usage": {
+		"model": "openrouter:z-ai/glm-5.3-flash",
+		"inputTokens": 16683,
+		"outputTokens": 2980,
+		"cacheReadTokens": 2432,
+		"cacheWriteTokens": 0,
+		"reasoningTokens": 1187,
+		"cacheWrite1hTokens": 0,
+		"steps": 3,
+		"calls": [
+			{
+				"inputTokens": 1216,
+				"outputTokens": 6,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 175,
+				"outputTokens": 58,
+				"cacheReadTokens": 1152,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 26
+			},
+			{
+				"inputTokens": 15292,
+				"outputTokens": 2916,
+				"cacheReadTokens": 1280,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 1161
+			}
+		],
+		"lastStep": {
+			"inputTokens": 15292,
+			"outputTokens": 2916,
+			"cacheReadTokens": 1280,
+			"cacheWriteTokens": 0,
+			"cacheWrite1hTokens": 0,
+			"reasoningTokens": 1161
+		}
+	},
+	"result": {
+		"path": "/home/noxz/Documents/College/04 - Cálculo/Pre parcial 3er corte.pdf",
+		"question": "Lista y describe TODOS los ejercicios y, sobre todo, los TIPOS de ejercicio de este pre-parcial. Para cada uno: el enunciado exacto (con las fórmulas tal cual aparecen), qué pide, y qué técnica/tema pone a prueba (por ejemplo: Teorema de Rolle, Teorema del Valor Medio, graficar con primera/segunda derivada, optimización, razones de cambio relacionadas, regla de L'Hôpital, antiderivadas, continuidad/diferenciabilidad). Indica también el número total de ejercicios, el encabezado/instrucciones generales, y cualquier punto o tema que se repita. Soy un profesor preparando a un alumno para este examen en 2 horas y necesito saber exactamente qué tipos de problema hay que practicar.",
+		"brief": "# Brief: Pre-parcial 3er corte — Cálculo Diferencial (UMNG)\n\n**Advertencia importante:** el PDF no es el examen impreso sino una **guía resuelta a mano** por el alumno (Nicolás Ardila, asignatura \"Cálculo Diferencial\", profesor Marli Yohana Vargas, código 601494; en la cabecera solo hay campos de Fecha/Nota/Grado, sin instrucciones generales impresas) (p. 1). Los enunciados exactos no aparecen como texto: se reconstruyen a partir de lo que el alumno resolvió. Hay **8 ejercicios numerados**, de los cuales el 8 quedó en blanco (\"No alcancé jeje\", p. 4). Los tipos de problema son:\n\n**1. Teorema de Rolle** (p. 1): f(x) = x³ − 4x. Pide: ¿continua? (sí, polinomial), ¿derivable en (−2,0)? y f(a)=f(b) → f(−2)=f(0)=0; resuelve 3c²−4=0 → c = −2√3/3 ≈ 1.1547 (\"fuera del intervalo\"), respuesta c = −2√3/3. Técnica: verificar hipótesis de Rolle y hallar c con f′(c)=0.\n\n**2. Teorema del Valor Medio + recta tangente** (p. 1): f(x) = x² − 2x + 3 en [1,5]. a) continuidad y derivabilidad en (1,5); b) f′(c) = (f(b)−f(a))/(b−a), m_sec = 16/4 = 4 → 2c−2=4 → c=3; c) ecuaciones de las rectas tangentes: y = 4x−2 (en x=1) y y = 4x−6 (en el punto (3,6)), con gráfica de la parábola. Técnica: TVM y tangente en el punto c.\n\n**3. Regla de L'Hôpital — tres límites** (p. 2): a) lim_{x→0} (eˣ−1−x)/x³ (0/0, aplica L'H dos veces: → lim eˣ/(3x²) → lim eˣ/6x = 1/0); b) lim_{x→2} (x³−8)/(x²+x−6) = 12/5; c) lim_{x→0} (2−cos(2x))/x² (el alumno nota que da 1/0, \"¿no es indeterminado?\") y luego lim_{x→0} (1−cos(2x))/x² = 2 con dos L'H. Técnica: límites indeterminados 0/0, identificar cuándo L'H **no** aplica.\n\n**4. Optimización / razones de cambio relacionadas (problema de bote y playa)** (p. 2): P punto de partida, Q punto más cercano sobre la playa, S población destino, R punto de desembarco; 6 mi mar adentro, 12 mi de playa, d_bote = √(36+x²), d_pie = 12−x. Función T(x) = √(36+x²)/4 + (12−x)/5 (velocidades 4 y 5). Deriva T′(x) = x/(4√(36+x²)) − 1/5, iguala a 0 → 9x²=576 → x=±8, respuesta x=8; verifica T(0)=3.9h, T(8)=3.3h, T(12)=3.354h. Técnica: minimizar una función de tiempo (optimización con modelo geométrico).\n\n**5. Antiderivadas con comprobación** (p. 3): a) f(x) = ⁴√x³ + 2/√x → F(x) = (4/7)x^{7/4} + 4x^{1/2} + C; b) f(x) = x²√x + ³√x → F(x) = (2/7)x^{7/2} + (3/4)x^{4/3} + C. En ambas se \"comprueba\" derivando F y recuperando f. Técnica: integración de potencias con exponentes fraccionarios (reescribir raíces como x^{p/q}).\n\n**6. Optimización de costos (caja abierta con restricción de volumen)** (p. 3): V = (3x)(x)(h) = 12 → h = 4/x²; costo base $15.000, laterales $8.000; C(x,h) = 15000(3x²) + 8000(8xh) → C(x) = 45000x² + 256000/x, x>0. C′(x)=0 → x = ∛(128/45) ≈ 1.4169 m, h ≈ 1.99 m; C''(x) = 90000 + 512000/x³ > 0 → \"cóncava hacia arriba\" (mínimo); C_min ≈ $271.014,37. Técnica: optimización con dos variables + restricción, y criterio de la segunda derivada. **Nota: este ejercicio y el 4 son el mismo tipo** (optimización aplicada).\n\n**7. Graficar con primera y segunda derivada** (p. 4): f(x) = x⁴ − 8x² + 5 (se pide \"Evaluar\"). a) f′(x) = 4x³ − 16x = 4x(x−2)(x+2), puntos críticos x=−2, 0, 2; tabla de intervalos con valores de prueba y signo (decreciente/creciente); b) clasificación por cambio de signo de f′: mínimo en (−2,−11), **máximo en (0,5)**, mínimo en (2,−11), con bosquejo de la curva en \"W\"; c) f″(x) = 12x² − 16 → puntos de inflexión x = ±2√3/3 ≈ ±1.155 y tabla de concavidad (∪ / ∩ / ∪). Técnica: análisis completo de curva con f′ y f″.\n\n**8. Sin contenido** (p. 4): solo el número \"8.\" y la nota \"No alcancé jeje\"; el tipo de ejercicio es desconocido — avisar al alumno que el examen puede tener un problema adicional no cubierto aquí.\n\n**Qué practicar en las 2 horas, por prioridad:** (1) optimización aplicada — aparece 2 de 7 veces (ej. 4 y 6), con el patrón \"plantear función → derivar → igualar a 0 → verificar con f″ o tabla\"; (2) derivar y usar f′/f″ para gráfica, máximos/mínimos, monotonía y concavidad (ej. 7); (3) L'Hôpital con repetición y detección de indeterminación (ej. 3); (4) verificación de hipótesis de Rolle/TVM y hallar c (ej. 1 y 2, que se repiten casi igual); (5) antiderivadas de raíces/potencias con comprobación por derivación (ej. 5). **Hilo conductor:** en casi todos los ejercicios el paso clave es derivar correctamente e interpretar el signo o el cero de la derivada.\n\nPages consulted: 1, 2, 3, 4",
+		"pagesRead": [
+			1,
+			2,
+			3,
+			4
+		],
+		"pagesConsulted": [
+			1,
+			2,
+			3,
+			4
+		]
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

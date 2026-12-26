@@ -1,0 +1,151 @@
+{
+	"id": "job_mvn9qx8h_84247234",
+	"kind": "research",
+	"chatId": "chat_mvn7pl1l_a183b9ea",
+	"toolCallId": "call_fc6328f107b1479582499946467e256b",
+	"status": "done",
+	"activity": "delivered",
+	"createdAt": "2026-10-25T03:29:17.249Z",
+	"updatedAt": "2026-10-25T03:40:44.606Z",
+	"usage": {
+		"model": "openrouter:deepseek/deepseek-v4.1-flash-1017",
+		"inputTokens": 53980,
+		"outputTokens": 5749,
+		"cacheReadTokens": 238336,
+		"cacheWriteTokens": 0,
+		"reasoningTokens": 3108,
+		"cacheWrite1hTokens": 0,
+		"steps": 11,
+		"calls": [
+			{
+				"inputTokens": 1641,
+				"outputTokens": 162,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 1929,
+				"outputTokens": 232,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 203
+			},
+			{
+				"inputTokens": 18527,
+				"outputTokens": 263,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 263
+			},
+			{
+				"inputTokens": 484,
+				"outputTokens": 95,
+				"cacheReadTokens": 18432,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 95
+			},
+			{
+				"inputTokens": 595,
+				"outputTokens": 155,
+				"cacheReadTokens": 18432,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 155
+			},
+			{
+				"inputTokens": 9587,
+				"outputTokens": 512,
+				"cacheReadTokens": 18432,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 512
+			},
+			{
+				"inputTokens": 6961,
+				"outputTokens": 289,
+				"cacheReadTokens": 27904,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 289
+			},
+			{
+				"inputTokens": 429,
+				"outputTokens": 139,
+				"cacheReadTokens": 34816,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 7595,
+				"outputTokens": 547,
+				"cacheReadTokens": 34816,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 547
+			},
+			{
+				"inputTokens": 880,
+				"outputTokens": 167,
+				"cacheReadTokens": 42240,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 167
+			},
+			{
+				"inputTokens": 5352,
+				"outputTokens": 3188,
+				"cacheReadTokens": 43264,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 877
+			}
+		],
+		"lastStep": {
+			"inputTokens": 5352,
+			"outputTokens": 3188,
+			"cacheReadTokens": 43264,
+			"cacheWriteTokens": 0,
+			"cacheWrite1hTokens": 0,
+			"reasoningTokens": 877
+		}
+	},
+	"result": {
+		"brief": "## Summary\nYes. C23 (ISO/IEC 9899:2024) **requires** two's complement for signed integer types: the standard now says the sign bit, when set, \"has value −(2^N−1)\", and an explicit note states that this representation \"is called two's complement\" and that previous editions additionally allowed other sign representations. Before C23, the standard **permitted but did not require** two's complement: C99, C11 and C17 all listed sign-and-magnitude, two's complement and ones' complement as the three allowed options and made the choice implementation-defined. So two's complement was universal practice but not a conformance requirement until C23.\n\n## Findings\n\n1. **C23 mandates two's complement in normative wording.** ISO/IEC 9899:2024 §6.2.6.2 (Integer types) specifies that for a signed type whose corresponding unsigned type has width N, \"N−1 are value bits and the remaining bit is the sign bit… If the sign bit is one, it has value −(2^N−1).\" The three-way choice was deleted. [N3220 working draft, §6.2.6.2, p. 42–43](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf)\n\n2. **C23 states this outright in an informative note.** NOTE 2 in §6.2.6.2 reads: \"The sign representation defined in this document is called two's complement. Previous editions of this document (specifically ISO/IEC 9899:2018 and prior editions) additionally allowed other sign representations.\" That single note is the cleanest citable sentence for a lesson. [N3220, §6.2.6.2, p. 43](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf)\n\n3. **The C23 minimum ranges changed accordingly — a visible, testable consequence.** `<limits.h>` minimums are now `SCHAR_MIN = -128`, `SHRT_MIN = -32768`, `INT_MIN = -32768`, `LONG_MIN = -2147483648`, `LLONG_MIN = -9223372036854775808`, each documented as `−2^(WIDTH−1)`. Pre-C23 the guaranteed minimum for 8-bit `signed char` was only −127. [N3220, Annex E.2, p. 508](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf)\n\n4. **C99 permitted all three representations and made the choice implementation-defined.** §6.2.6.2 of C99 (as amended by TC3) lists: sign-and-magnitude, \"the sign bit has the value −(2^N) (two's complement)\", and \"−(2^N−1) (ones' complement)\", then states: \"Which of these applies is implementation-defined, as is whether the value with sign bit 1 and all value bits zero … is a trap representation or a normal value.\" [N1256 (C99+TC3), §6.2.6.2, p. 51](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf)\n\n5. **C99's guaranteed minimum ranges reflect that freedom.** Minimum magnitudes were `SCHAR_MIN -127 // −(2^7 − 1)`, `INT_MIN -32767 // −(2^15 − 1)`, `LONG_MIN -2147483647`, `LLONG_MIN -9223372036854775807`, with the note that implementations may use greater magnitudes \"with the same sign.\" [N1256, §5.2.4.2.1, p. 34](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf)\n\n6. **C11 and C17 carried identical permissive wording.** C11 §6.2.6.2 (quoted in full in WG14 paper N2218) is word-for-word the three-option text including \"Which of these applies is implementation-defined.\" C17 (ISO/IEC 9899:2018) is unchanged: its §6.2.6.2 still lists sign and magnitude, \"−(2^M) (two's complement)\" and \"−(2^M−1) (ones' complement)\", and its Annex J.3.5 still lists as an implementation-defined behaviour \"Whether signed integer types are represented using sign and magnitude, two's complement, or ones' complement.\" [N2218, §3](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2218.htm) · [N2310 (C17 final draft), §6.2.6.2, p. 48 and Annex J.3.5](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2310.pdf)\n\n7. **C17 even allowed `INT_MIN`'s bit pattern to be a trap representation.** The adopted change paper notes: \"Even for two's complement representation C17 allowed that the value with sign bit 1 and all other bits 0 might be a trap representation. We change this…\" C23 also removed the pre-C23 possibility that signed and unsigned corresponding types differ in width by one (\"C17… the widths of corresponding signed and unsigned may differ by one\"). [N2412v2 (Bastien & Gustedt), §3.1–3.2, p. 1–2](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2412.pdf)\n\n8. **The pre-C23 abstraction was a deliberate, acknowledged gap between spec and practice.** WG14 paper N2218 (\"Signed Integers are Two's Complement\") documents that C11's three representations forced the abstract machine to carry \"an extraordinary value which traps, extra padding bits, integral negative zero\"; it surveys implementations and finds the only known non-two's-complement machines are Unisys (now emulated on x86 with FPGAs), and that MSVC, GCC and LLVM support only two's complement. cppreference summarizes the same: before C23 \"the C Standard allowed any signed integer representation,\" while \"almost all C compilers use two's complement… the only known exceptions are some compilers for UNISYS\"; since C23 it is the only representation allowed. [N2218, §1 and §4](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2218.htm) · [cppreference: Arithmetic types — Range of values](https://en.cppreference.com/w/c/language/arithmetic_types)\n\n9. **C23 lists the old representations as a removed feature, and the driver was C++20.** cppreference's C23 change list has under \"Removed features\": \"Representations for signed integers other than two's complement.\" The change followed WG21's P0907; N2412 says it implements \"the agreed change to abandon ones' complement and sign-and-magnitude representation from C\" and is \"a follow-up to document N2218.\" C23 bumps `__STDC_VERSION__` to `202311L`. [cppreference: C23 — Obsolete features](https://en.cppreference.com/w/c/23) · [N2412v2, §1, p. 1](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2412.pdf)\n\n10. **Precision for teaching: C23 mandates the *sign representation*, not everything else.** The standard still says \"There may or may not be any padding bits,\" still leaves the values of padding bits unspecified, still distinguishes \"non-value representations,\" does not mandate endianness or bit layout, and signed overflow remains undefined behaviour (N2412 explicitly notes WG14 did not adopt C++'s modulo-on-overflow rules). So the accurate statement is: two's complement encoding is required; arithmetic that leaves the representable range is still UB. [N3220, §6.2.6.2, p. 42–43](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf) · [N2412v2, §1, p. 1](https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2412.pdf)\n\n## Sources\n- **Kept:** ISO/IEC 9899:2024 working draft N3220 (https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf) — primary normative text; §6.2.6.2 wording, NOTE 2, Annex E limits.\n- **Kept:** N2412v2, \"Two's complement sign representation for C2x\" (https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2412.pdf) — the adopted proposal; explains exactly what changed from C17, including trap representation and width coupling.\n- **Kept:** N2218, \"Signed Integers are Two's Complement\" (https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2218.htm) — quotes C11 §6.2.6.2 verbatim; implementation survey (Unisys as sole exception).\n- **Kept:** N1256, C99 + TC3 committee draft (https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf) — C99 permissive wording and −127/−32767 minimums.\n- **Kept:** N2310, C17 final committee draft (https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2310.pdf) — confirms C17 retained the three-option text and Annex J.3.5 implementation-defined entry.\n- **Kept:** cppreference, Arithmetic types (https://en.cppreference.com/w/c/language/arithmetic_types) — clear teaching-friendly summary of the before/after rule and ranges.\n- **Kept:** cppreference, C23 (https://en.cppreference.com/w/c/23) — \"removed features\" confirmation and `202311L`.\n- **Dropped:** none fetched; all retrievals were used.\n\n## Gaps\n- **Web search was unavailable** (\"no search engine is configured… Set a Tavily or Brave search API key\"), so I could not sweep for secondary/pedagogical write-ups, compiler-release notes, or post-publication commentary. Everything above comes from directly fetching URLs I already knew (open-std.org WG14 documents and cppreference). The primary-source chain is solid, but a broader search could surface additional classroom-friendly explanations.\n- **Exact published-clause pagination of ISO/IEC 9899:2024** is not verifiable here (the paywalled published text); all page citations are to the N3220 working draft, whose clause numbering (§6.2.6.2, §5.2.4.2.1/Annex E) matches the published standard.\n- **C11 exact page numbers** were not checked against a C11 draft PDF (the C11 wording is quoted verbatim inside N2218 instead); clause numbers are reliable, page numbers are not offered.\n- Useful next step for the lesson: check your compiler's `<limits.h>` (`gcc -dM -E - < /dev/null | grep INT_MIN`) to show `INT_MIN` as -2147483648 on the platform, contrasting with the C99-era guaranteed -32767.\n\n## Tools\nUsed: `web_fetch` (cppreference pages, N2218), `web_fetch_pdf` + `pdf_search` + `pdf_extract` (N3220, N1256, N2310, N2412). `web_search` was called three times and failed each time with a \"no search engine configured / missing Tavily or Brave API key\" error; per instructions I did not keep retrying it and proceeded with direct URL fetches.",
+		"sources": [
+			{
+				"title": "N3220 working draft, §6.2.6.2, p. 42–43",
+				"url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n3220.pdf"
+			},
+			{
+				"title": "N1256 (C99+TC3), §6.2.6.2, p. 51",
+				"url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf"
+			},
+			{
+				"title": "N2218, §3",
+				"url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2218.htm"
+			},
+			{
+				"title": "N2310 (C17 final draft), §6.2.6.2, p. 48 and Annex J.3.5",
+				"url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2310.pdf"
+			},
+			{
+				"title": "N2412v2 (Bastien & Gustedt), §3.1–3.2, p. 1–2",
+				"url": "https://www.open-std.org/jtc1/sc22/wg14/www/docs/n2412.pdf"
+			},
+			{
+				"title": "cppreference: Arithmetic types — Range of values",
+				"url": "https://en.cppreference.com/w/c/language/arithmetic_types"
+			},
+			{
+				"title": "cppreference: C23 — Obsolete features",
+				"url": "https://en.cppreference.com/w/c/23"
+			}
+		]
+	}
+}

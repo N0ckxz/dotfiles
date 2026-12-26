@@ -1,0 +1,4 @@
+-Xmx2048m
+-Dide.managed.by.toolbox=/home/noxz/Jetbrains/jetbrains-toolbox-3.8.1.88030/bin/jetbrains-toolbox
+-Dtoolbox.notification.token=e660c4c7-eae3-4049-887e-1ab743a82030
+-Dtoolbox.notification.portFile=/home/noxz/.cache/JetBrains/Toolbox/ports/3ee5f2b6-4ee4-469b-889f-7a5fafa88498.port

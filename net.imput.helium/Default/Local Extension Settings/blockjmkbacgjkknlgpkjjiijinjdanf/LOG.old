@@ -1,0 +1,11 @@
+2026/10/08-21:09:10.455 44ba Creating DB /home/noxz/.config/net.imput.helium/Default/Local Extension Settings/blockjmkbacgjkknlgpkjjiijinjdanf since it was missing.
+2026/10/08-21:09:10.458 44ba Reusing MANIFEST /home/noxz/.config/net.imput.helium/Default/Local Extension Settings/blockjmkbacgjkknlgpkjjiijinjdanf/MANIFEST-000001
+2026/10/08-21:09:11.946 44bb Level-0 table #5: started
+2026/10/08-21:09:12.015 44bb Level-0 table #5: 4671000 bytes OK
+2026/10/08-21:09:12.030 44bb Delete type=0 #3
+2026/10/08-21:09:27.194 44bb Level-0 table #7: started
+2026/10/08-21:09:27.206 44bb Level-0 table #7: 4468630 bytes OK
+2026/10/08-21:09:27.208 44bb Delete type=0 #4
+2026/10/08-21:09:28.216 44bb Level-0 table #9: started
+2026/10/08-21:09:28.232 44bb Level-0 table #9: 6562470 bytes OK
+2026/10/08-21:09:28.235 44bb Delete type=0 #6

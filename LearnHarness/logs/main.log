@@ -1,0 +1,671 @@
+[2026-10-24T01:55:43.714Z] starting server: /tmp/.mount_LearnH9F8tls/resources/server/standalone/server.js
+[2026-10-24T01:55:43.733Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: ABSENT (no BYOK keys yet)
+[2026-10-24T01:55:44.293Z] server: ▲ Next.js 16.3.2
+[2026-10-24T01:55:44.293Z] server: - Local:         http://127.0.0.1:44857
+[2026-10-24T01:55:44.293Z] server: - Network:       http://127.0.0.1:44857
+[2026-10-24T01:55:44.294Z] server: ✓ Ready in 0ms
+[2026-10-24T01:55:44.309Z] server: ✓ Running next.config took 14ms
+[2026-10-24T01:55:45.497Z] server up: http://127.0.0.1:44857
+[2026-10-24T01:55:45.873Z] window open: http://127.0.0.1:44857
+[2026-10-24T01:55:45.874Z] updater: Checking for update
+[2026-10-24T01:55:46.047Z] updater: Generated new staging user ID: 55b14858-263c-572f-917a-e438f7148f3a
+[2026-10-24T01:55:47.885Z] updater: Update for version 0.3.4 is not available (latest version: 0.3.4, downgrade is disallowed).
+[2026-10-24T01:57:19.902Z] starting server: /tmp/.mount_LearnHVx89QW/resources/server/standalone/server.js
+[2026-10-24T01:57:19.923Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: ABSENT (no BYOK keys yet)
+[2026-10-24T01:57:20.533Z] server: ▲ Next.js 16.3.2
+[2026-10-24T01:57:20.534Z] server: - Local:         http://127.0.0.1:39357
+[2026-10-24T01:57:20.534Z] server: - Network:       http://127.0.0.1:39357
+[2026-10-24T01:57:20.535Z] server: ✓ Ready in 0ms
+[2026-10-24T01:57:20.539Z] server: ✓ Running next.config took 3ms
+[2026-10-24T01:57:21.666Z] server up: http://127.0.0.1:39357
+[2026-10-24T01:57:22.063Z] window open: http://127.0.0.1:39357
+[2026-10-24T01:57:22.063Z] updater: Checking for update
+[2026-10-24T01:57:24.153Z] updater: Update for version 0.3.4 is not available (latest version: 0.3.4, downgrade is disallowed).
+[2026-10-24T04:02:49.092Z] starting server: /tmp/.mount_LearnHzkYwf5/resources/server/standalone/server.js
+[2026-10-24T04:02:49.113Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-24T04:02:49.762Z] server: ▲ Next.js 16.3.2
+[2026-10-24T04:02:49.763Z] server: - Local:         http://127.0.0.1:46221
+[2026-10-24T04:02:49.763Z] server: - Network:       http://127.0.0.1:46221
+[2026-10-24T04:02:49.764Z] server: ✓ Ready in 0ms
+[2026-10-24T04:02:49.768Z] server: ✓ Running next.config took 3ms
+[2026-10-24T04:02:50.897Z] server up: http://127.0.0.1:46221
+[2026-10-24T04:02:51.285Z] window open: http://127.0.0.1:46221
+[2026-10-24T04:02:51.285Z] updater: Checking for update
+[2026-10-24T04:02:52.958Z] updater: Update for version 0.3.4 is not available (latest version: 0.3.4, downgrade is disallowed).
+[2026-10-24T04:35:19.831Z] starting server: /tmp/.mount_LearnHruaEfe/resources/server/standalone/server.js
+[2026-10-24T04:35:19.852Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-24T04:35:20.476Z] server: ▲ Next.js 16.3.2
+[2026-10-24T04:35:20.476Z] server: - Local:         http://127.0.0.1:35305
+[2026-10-24T04:35:20.477Z] server: - Network:       http://127.0.0.1:35305
+[2026-10-24T04:35:20.477Z] server: ✓ Ready in 0ms
+[2026-10-24T04:35:20.482Z] server: ✓ Running next.config took 3ms
+[2026-10-24T04:35:21.614Z] server up: http://127.0.0.1:35305
+[2026-10-24T04:35:22.000Z] window open: http://127.0.0.1:35305
+[2026-10-24T04:35:22.000Z] updater: Checking for update
+[2026-10-24T04:35:23.534Z] updater: Update for version 0.3.4 is not available (latest version: 0.3.4, downgrade is disallowed).
+[2026-10-24T16:17:29.352Z] starting server: /tmp/.mount_LearnH2e2r6f/resources/server/standalone/server.js
+[2026-10-24T16:17:29.373Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-24T16:17:30.043Z] server: ▲ Next.js 16.3.2
+[2026-10-24T16:17:30.044Z] server: - Local:         http://127.0.0.1:35269
+[2026-10-24T16:17:30.044Z] server: - Network:       http://127.0.0.1:35269
+[2026-10-24T16:17:30.045Z] server: ✓ Ready in 0ms
+[2026-10-24T16:17:30.049Z] server: ✓ Running next.config took 3ms
+[2026-10-24T16:17:31.196Z] server up: http://127.0.0.1:35269
+[2026-10-24T16:17:31.606Z] window open: http://127.0.0.1:35269
+[2026-10-24T16:17:31.606Z] updater: Checking for update
+[2026-10-24T16:17:33.299Z] updater: Update for version 0.3.4 is not available (latest version: 0.3.4, downgrade is disallowed).
+[2026-10-24T18:28:01.259Z] server: [extraction chat_mvlwpmbz_f83b3b50] pipeline start — 4467 uncovered tok, 18 messages, 2 batch(es) of ≤4096 tok
+[2026-10-24T18:28:01.260Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor starting (170 markdown lines)
+[2026-10-24T18:28:40.344Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-10-24T18:28:40.346Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor done in 39086ms
+[2026-10-24T18:28:40.346Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor starting (16 propositions, 0 graph nodes)
+[2026-10-24T18:28:41.700Z] server: [extraction] auditor step 1: toolUse, tools: list_sessions
+[2026-10-24T18:28:43.857Z] server: [extraction] auditor step 2: toolUse, tools: submit_review
+[2026-10-24T18:28:43.858Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] audit: 16 propositions through, 0 linked to existing nodes
+[2026-10-24T18:28:43.858Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor done in 3511ms
+[2026-10-24T18:28:43.889Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] merged: 16 nodes, 7 chains
+[2026-10-24T18:28:43.904Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor starting (27 markdown lines, digest 24 lines)
+[2026-10-24T18:28:50.850Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-10-24T18:28:50.851Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor done in 6947ms
+[2026-10-24T18:28:50.851Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor starting (4 propositions, 16 graph nodes)
+[2026-10-24T18:28:51.517Z] server: [extraction] auditor step 1: toolUse, tools: list_sessions
+[2026-10-24T18:28:52.720Z] server: [extraction] auditor step 2: toolUse, tools: list_propositions
+[2026-10-24T18:28:54.506Z] server: [extraction] auditor step 3: toolUse, tools: find, find
+[2026-10-24T18:28:57.695Z] server: [extraction] auditor step 4: toolUse, tools: submit_review
+[2026-10-24T18:28:57.695Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] audit: 4 propositions through, 0 linked to existing nodes
+[2026-10-24T18:28:57.695Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor done in 6844ms
+[2026-10-24T18:28:57.733Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] merged: 4 nodes, 2 chains
+[2026-10-24T18:28:57.748Z] server: [extraction chat_mvlwpmbz_f83b3b50] merged: 20 nodes, 9 chains (56494ms total, 2 batch job(s))
+[2026-10-25T02:29:45.590Z] starting server: /tmp/.mount_LearnHjDiCSN/resources/server/standalone/server.js
+[2026-10-25T02:29:45.607Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-25T02:29:46.225Z] server: ▲ Next.js 16.3.2
+[2026-10-25T02:29:46.226Z] server: - Local:         http://127.0.0.1:46005
+[2026-10-25T02:29:46.226Z] server: - Network:       http://127.0.0.1:46005
+[2026-10-25T02:29:46.227Z] server: ✓ Ready in 0ms
+[2026-10-25T02:29:46.231Z] server: ✓ Running next.config took 3ms
+[2026-10-25T02:29:47.372Z] server up: http://127.0.0.1:46005
+[2026-10-25T02:29:47.754Z] window open: http://127.0.0.1:46005
+[2026-10-25T02:29:47.754Z] updater: Checking for update
+[2026-10-25T02:29:49.614Z] updater: Found version 0.3.7 (url: LearnHarness-0.3.7-x86_64.AppImage, LearnHarness-0.3.7-amd64.deb)
+[2026-10-25T02:29:49.614Z] updater: Downloading update from LearnHarness-0.3.7-x86_64.AppImage, LearnHarness-0.3.7-amd64.deb
+[2026-10-25T02:29:50.271Z] updater: File has 425 changed blocks
+[2026-10-25T02:29:50.299Z] updater: Full: 182,265.28 KB, To download: 8,984.29 KB (5%)
+[2026-10-25T02:29:50.302Z] updater: Differential download: https://github.com/amosblomqvist/learnharness/releases/download/v0.3.7/LearnHarness-0.3.7-x86_64.AppImage
+[2026-10-25T02:29:50.408Z] updater: Redirect to https://release-assets.githubusercontent.com/github-production-release-asset/1422597771/8dcc36aa-02d0-4647-8288-bbe19905b347
+[2026-10-25T02:29:55.059Z] updater: New version 0.3.7 has been downloaded to /home/noxz/.cache/learnharness-updater/pending/LearnHarness-0.3.7-x86_64.AppImage
+[2026-10-25T02:29:55.061Z] update downloaded: 0.3.7 — banner shown
+[2026-10-25T02:29:59.390Z] updater: Install on explicit quitAndInstall
+[2026-10-25T02:29:59.390Z] updater: Install: isSilent: false, isForceRunAfter: true
+[2026-10-25T02:29:59.403Z] updater: Executing: /home/noxz/AppImages/LearnHarness-0.3.7-x86_64.AppImage with args: 
+[2026-10-25T02:29:59.423Z] updater: Update installer has already been triggered. Quitting application.
+[2026-10-25T02:30:01.870Z] starting server: /tmp/.mount_LearnHb6Ighn/resources/server/standalone/server.js
+[2026-10-25T02:30:01.881Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-25T02:30:02.298Z] server: ▲ Next.js 16.3.2
+[2026-10-25T02:30:02.299Z] server: - Local:         http://127.0.0.1:39599
+[2026-10-25T02:30:02.299Z] server: - Network:       http://127.0.0.1:39599
+[2026-10-25T02:30:02.299Z] server: ✓ Ready in 0ms
+[2026-10-25T02:30:02.302Z] server: ✓ Running next.config took 1.6ms
+[2026-10-25T02:30:03.505Z] server up: http://127.0.0.1:39599
+[2026-10-25T02:30:03.749Z] window open: http://127.0.0.1:39599
+[2026-10-25T02:30:03.749Z] updater: Checking for update
+[2026-10-25T02:30:05.784Z] updater: Update for version 0.3.7 is not available (latest version: 0.3.7, downgrade is disallowed).
+[2026-10-25T15:45:35.894Z] starting server: /tmp/.mount_LearnH7mBaWT/resources/server/standalone/server.js
+[2026-10-25T15:45:35.907Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-25T15:45:36.291Z] server: ▲ Next.js 16.3.2
+[2026-10-25T15:45:36.292Z] server: - Local:         http://127.0.0.1:46657
+[2026-10-25T15:45:36.292Z] server: - Network:       http://127.0.0.1:46657
+[2026-10-25T15:45:36.293Z] server: ✓ Ready in 0ms
+[2026-10-25T15:45:36.296Z] server: ✓ Running next.config took 1.7ms
+[2026-10-25T15:45:37.466Z] server up: http://127.0.0.1:46657
+[2026-10-25T15:45:37.718Z] window open: http://127.0.0.1:46657
+[2026-10-25T15:45:37.719Z] updater: Checking for update
+[2026-10-25T15:45:39.278Z] updater: Update for version 0.3.7 is not available (latest version: 0.3.7, downgrade is disallowed).
+[2026-10-25T16:11:04.700Z] server: [extraction chat_mvlwpmbz_f83b3b50] pipeline start — 4201 uncovered tok, 8 messages, 2 batch(es) of ≤4096 tok
+[2026-10-25T16:11:04.701Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor starting (205 markdown lines, digest 30 lines)
+[2026-10-25T16:11:33.334Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-10-25T16:11:33.337Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor done in 28636ms
+[2026-10-25T16:11:33.338Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor starting (17 propositions, 20 graph nodes)
+[2026-10-25T16:11:34.182Z] server: [extraction] auditor step 1: toolUse, tools: list_sessions
+[2026-10-25T16:11:35.158Z] server: [extraction] auditor step 2: toolUse, tools: list_propositions
+[2026-10-25T16:11:38.278Z] server: [extraction] auditor step 3: toolUse, tools: find, find, find, find
+[2026-10-25T16:11:39.405Z] server: [extraction] auditor step 4: toolUse, tools: find, find, find, find
+[2026-10-25T16:11:41.656Z] server: [extraction] auditor step 5: toolUse, tools: submit_review
+[2026-10-25T16:11:41.657Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] audit: 17 propositions through, 2 linked to existing nodes
+[2026-10-25T16:11:41.657Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor done in 8319ms
+[2026-10-25T16:11:41.708Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] merged: 15 nodes, 8 chains
+[2026-10-25T16:11:41.731Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor starting (9 markdown lines, digest 53 lines)
+[2026-10-25T16:11:46.061Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-10-25T16:11:46.061Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor done in 4330ms
+[2026-10-25T16:11:46.062Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor starting (2 propositions, 35 graph nodes)
+[2026-10-25T16:11:47.335Z] server: [extraction] auditor step 1: toolUse, tools: list_sessions
+[2026-10-25T16:11:49.747Z] server: [extraction] auditor step 2: toolUse, tools: list_propositions
+[2026-10-25T16:11:53.835Z] server: [extraction] auditor step 3: toolUse, tools: find, find, find, find
+[2026-10-25T16:11:57.008Z] server: [extraction] auditor step 4: toolUse, tools: find, find, find, find
+[2026-10-25T16:12:00.703Z] server: [extraction] auditor step 5: toolUse, tools: submit_review
+[2026-10-25T16:12:00.703Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] audit: 2 propositions through, 1 linked to existing nodes
+[2026-10-25T16:12:00.704Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor done in 14642ms
+[2026-10-25T16:12:00.761Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] merged: 1 nodes, 2 chains
+[2026-10-25T16:12:00.783Z] server: [extraction chat_mvlwpmbz_f83b3b50] merged: 16 nodes, 10 chains (56092ms total, 2 batch job(s))
+[2026-10-28T00:58:36.276Z] starting server: /tmp/.mount_LearnHTv9xS1/resources/server/standalone/server.js
+[2026-10-28T00:58:36.289Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-28T00:58:36.681Z] server: ▲ Next.js 16.3.2
+[2026-10-28T00:58:36.682Z] server: - Local:         http://127.0.0.1:40127
+[2026-10-28T00:58:36.682Z] server: - Network:       http://127.0.0.1:40127
+[2026-10-28T00:58:36.683Z] server: ✓ Ready in 0ms
+[2026-10-28T00:58:36.685Z] server: ✓ Running next.config took 1.5ms
+[2026-10-28T00:58:37.879Z] server up: http://127.0.0.1:40127
+[2026-10-28T00:58:38.131Z] window open: http://127.0.0.1:40127
+[2026-10-28T00:58:38.131Z] updater: Checking for update
+[2026-10-28T00:58:40.161Z] updater: Found version 0.3.9 (url: LearnHarness-0.3.9-x86_64.AppImage, LearnHarness-0.3.9-amd64.deb)
+[2026-10-28T00:58:40.162Z] updater: Downloading update from LearnHarness-0.3.9-x86_64.AppImage, LearnHarness-0.3.9-amd64.deb
+[2026-10-28T00:58:40.164Z] updater: Cached update sha512 checksum doesn't match the latest available update. New update must be downloaded. Cached: pJZuQTZrF8J0ntWuQnzHo4tu8zJd2QdGJg+0TLru5+mlK/lJhf5tNjhNWYRvgBnc1KaEp76kN/YkOeWwBEGycA==, expected: UxeUAQlgcRXnKc7NrB1WTZcv1wtKXXmgD91lwsjf6VBJzw0myGkhTf1FswAQekf1O952uLR0ObqXeIGcLd2ReA==. Directory for cached update will be cleaned
+[2026-10-28T00:58:40.519Z] updater: File has 5692 changed blocks
+[2026-10-28T00:58:40.553Z] updater: Full: 183,486.71 KB, To download: 116,088.41 KB (63%)
+[2026-10-28T00:58:40.555Z] updater: Differential download: https://github.com/amosblomqvist/learnharness/releases/download/v0.3.9/LearnHarness-0.3.9-x86_64.AppImage
+[2026-10-28T00:58:40.644Z] updater: Redirect to https://release-assets.githubusercontent.com/github-production-release-asset/1422597771/6bd4ac6e-a0c0-4b4d-bd91-0294128abebd
+[2026-10-28T00:58:49.002Z] updater: New version 0.3.9 has been downloaded to /home/noxz/.cache/learnharness-updater/pending/LearnHarness-0.3.9-x86_64.AppImage
+[2026-10-28T00:58:49.003Z] update downloaded: 0.3.9 — banner shown
+[2026-10-28T00:58:54.118Z] updater: Install on explicit quitAndInstall
+[2026-10-28T00:58:54.118Z] updater: Install: isSilent: false, isForceRunAfter: true
+[2026-10-28T00:58:54.131Z] updater: Executing: /home/noxz/AppImages/LearnHarness-0.3.9-x86_64.AppImage with args: 
+[2026-10-28T00:58:54.151Z] updater: Update installer has already been triggered. Quitting application.
+[2026-10-28T00:58:56.608Z] starting server: /tmp/.mount_LearnHlzuXdQ/resources/server/standalone/server.js
+[2026-10-28T00:58:56.629Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-28T00:58:57.076Z] server: ▲ Next.js 16.3.2
+[2026-10-28T00:58:57.077Z] server: - Local:         http://127.0.0.1:44511
+[2026-10-28T00:58:57.077Z] server: - Network:       http://127.0.0.1:44511
+[2026-10-28T00:58:57.078Z] server: ✓ Ready in 0ms
+[2026-10-28T00:58:57.081Z] server: ✓ Running next.config took 1.9ms
+[2026-10-28T00:58:58.358Z] server up: http://127.0.0.1:44511
+[2026-10-28T00:58:58.554Z] window open: http://127.0.0.1:44511
+[2026-10-28T00:58:58.555Z] updater: Checking for update
+[2026-10-28T00:59:00.800Z] updater: Update for version 0.3.9 is not available (latest version: 0.3.9, downgrade is disallowed).
+[2026-10-28T12:54:48.652Z] starting server: /tmp/.mount_LearnH1G2YSV/resources/server/standalone/server.js
+[2026-10-28T12:54:48.666Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-28T12:54:49.076Z] server: ▲ Next.js 16.3.2
+[2026-10-28T12:54:49.076Z] server: - Local:         http://127.0.0.1:33593
+[2026-10-28T12:54:49.076Z] server: - Network:       http://127.0.0.1:33593
+[2026-10-28T12:54:49.077Z] server: ✓ Ready in 0ms
+[2026-10-28T12:54:49.080Z] server: ✓ Running next.config took 1.9ms
+[2026-10-28T12:54:50.412Z] server up: http://127.0.0.1:33593
+[2026-10-28T12:54:50.626Z] window open: http://127.0.0.1:33593
+[2026-10-28T12:54:50.627Z] updater: Checking for update
+[2026-10-28T12:54:52.729Z] updater: Update for version 0.3.9 is not available (latest version: 0.3.9, downgrade is disallowed).
+[2026-10-28T19:19:51.320Z] starting server: /tmp/.mount_LearnHFbDN6o/resources/server/standalone/server.js
+[2026-10-28T19:19:51.333Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-28T19:19:51.721Z] server: ▲ Next.js 16.3.2
+[2026-10-28T19:19:51.722Z] server: - Local:         http://127.0.0.1:46171
+[2026-10-28T19:19:51.722Z] server: - Network:       http://127.0.0.1:46171
+[2026-10-28T19:19:51.722Z] server: ✓ Ready in 0ms
+[2026-10-28T19:19:51.725Z] server: ✓ Running next.config took 1.7ms
+[2026-10-28T19:19:52.982Z] server up: http://127.0.0.1:46171
+[2026-10-28T19:19:53.193Z] window open: http://127.0.0.1:46171
+[2026-10-28T19:19:53.193Z] updater: Checking for update
+[2026-10-28T19:19:54.848Z] updater: Update for version 0.3.9 is not available (latest version: 0.3.9, downgrade is disallowed).
+[2026-10-30T18:00:23.085Z] starting server: /tmp/.mount_LearnHzFISho/resources/server/standalone/server.js
+[2026-10-30T18:00:23.107Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-30T18:00:23.559Z] server: ▲ Next.js 16.3.2
+[2026-10-30T18:00:23.559Z] server: - Local:         http://127.0.0.1:45587
+[2026-10-30T18:00:23.559Z] server: - Network:       http://127.0.0.1:45587
+[2026-10-30T18:00:23.559Z] server: ✓ Ready in 0ms
+[2026-10-30T18:00:23.563Z] server: ✓ Running next.config took 1.9ms
+[2026-10-30T18:00:24.835Z] server up: http://127.0.0.1:45587
+[2026-10-30T18:00:25.053Z] window open: http://127.0.0.1:45587
+[2026-10-30T18:00:25.054Z] updater: Checking for update
+[2026-10-30T18:00:28.167Z] updater: Found version 0.4.0 (url: LearnHarness-0.4.0-x86_64.AppImage, LearnHarness-0.4.0-amd64.deb)
+[2026-10-30T18:00:28.167Z] updater: Downloading update from LearnHarness-0.4.0-x86_64.AppImage, LearnHarness-0.4.0-amd64.deb
+[2026-10-30T18:00:28.175Z] updater: Cached update sha512 checksum doesn't match the latest available update. New update must be downloaded. Cached: UxeUAQlgcRXnKc7NrB1WTZcv1wtKXXmgD91lwsjf6VBJzw0myGkhTf1FswAQekf1O952uLR0ObqXeIGcLd2ReA==, expected: d+MzCd899d36S/NW3j1C3WZywikBrAlq6Pwp3vgLoRtjvH8l91+2rjbNttXMXxe0/B38FW1fwKUQPsjQkuunVQ==. Directory for cached update will be cleaned
+[2026-10-30T18:00:28.749Z] updater: File has 1249 changed blocks
+[2026-10-30T18:00:28.780Z] updater: Full: 177,905.18 KB, To download: 25,828.87 KB (15%)
+[2026-10-30T18:00:28.782Z] updater: Differential download: https://github.com/amosblomqvist/learnharness/releases/download/v0.4.0/LearnHarness-0.4.0-x86_64.AppImage
+[2026-10-30T18:00:28.885Z] updater: Redirect to https://release-assets.githubusercontent.com/github-production-release-asset/1422597771/f9298298-91c3-490e-8385-dace96e25381
+[2026-10-30T18:00:35.470Z] server: (node:2541) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 drain listeners added to [Gzip]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+[2026-10-30T18:00:35.470Z] server: (Use `learnharness --trace-warnings ...` to show where the warning was created)
+[2026-10-30T18:00:36.168Z] updater: New version 0.4.0 has been downloaded to /home/noxz/.cache/learnharness-updater/pending/LearnHarness-0.4.0-x86_64.AppImage
+[2026-10-30T18:00:36.169Z] update downloaded: 0.4.0 — banner shown
+[2026-10-30T18:07:33.152Z] updater: Install on explicit quitAndInstall
+[2026-10-30T18:07:33.152Z] updater: Install: isSilent: false, isForceRunAfter: true
+[2026-10-30T18:07:33.189Z] updater: Executing: /home/noxz/AppImages/LearnHarness-0.4.0-x86_64.AppImage with args: 
+[2026-10-30T18:07:33.232Z] updater: Update installer has already been triggered. Quitting application.
+[2026-10-30T18:07:35.556Z] starting server: /tmp/.mount_LearnHWSohWa/resources/server/standalone/server.js
+[2026-10-30T18:07:35.578Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-30T18:07:36.008Z] server: ▲ Next.js 16.4.3
+[2026-10-30T18:07:36.008Z] server: - Local:         http://127.0.0.1:38697
+[2026-10-30T18:07:36.008Z] server: - Network:       http://127.0.0.1:38697
+[2026-10-30T18:07:36.009Z] server: ✓ Ready in 0ms
+[2026-10-30T18:07:36.012Z] server: ✓ Running next.config took 1.9ms
+[2026-10-30T18:07:37.437Z] server up: http://127.0.0.1:38697
+[2026-10-30T18:07:37.644Z] window open: http://127.0.0.1:38697
+[2026-10-30T18:07:37.645Z] updater: Checking for update
+[2026-10-30T18:07:40.680Z] updater: Update for version 0.4.0 is not available (latest version: 0.4.0, downgrade is disallowed).
+[2026-10-30T18:26:05.563Z] server: [extraction chat_mvlwpmbz_f83b3b50] pipeline start — 4109 uncovered tok, 10 messages, 2 batch(es) of ≤4096 tok
+[2026-10-30T18:26:05.565Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor starting (226 markdown lines, digest 56 lines)
+[2026-10-30T18:26:41.474Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-10-30T18:26:41.477Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor done in 35913ms
+[2026-10-30T18:26:41.478Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor starting (29 propositions, 36 graph nodes)
+[2026-10-30T18:26:42.523Z] server: [extraction] auditor step 1: toolUse, tools: list_sessions
+[2026-10-30T18:26:43.710Z] server: [extraction] auditor step 2: toolUse, tools: list_propositions
+[2026-10-30T18:27:01.587Z] server: [extraction] auditor step 3: toolUse, tools: find, find, find, find, find, find, find, find
+[2026-10-30T18:27:09.892Z] server: [extraction] auditor step 4: toolUse, tools: submit_review
+[2026-10-30T18:27:09.893Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] audit: 29 propositions through, 3 linked to existing nodes
+[2026-10-30T18:27:09.920Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor done in 28414ms
+[2026-10-30T18:27:09.998Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] merged: 26 nodes, 15 chains
+[2026-10-30T18:27:10.028Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor starting (3 markdown lines, digest 96 lines)
+[2026-10-30T18:27:11.474Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-10-30T18:27:11.474Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor done in 1447ms
+[2026-10-30T18:27:11.475Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor starting (0 propositions, 62 graph nodes)
+[2026-10-30T18:27:12.669Z] server: [extraction] auditor step 1: toolUse, tools: list_sessions
+[2026-10-30T18:27:13.951Z] server: [extraction] auditor step 2: toolUse, tools: submit_review
+[2026-10-30T18:27:13.952Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] audit: 0 propositions through, 0 linked to existing nodes
+[2026-10-30T18:27:13.952Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor done in 2477ms
+[2026-10-30T18:27:14.043Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] merged: 0 nodes, 0 chains
+[2026-10-30T18:27:14.071Z] server: [extraction chat_mvlwpmbz_f83b3b50] merged: 26 nodes, 15 chains (68517ms total, 2 batch job(s))
+[2026-10-30T21:28:29.639Z] server: [extraction chat_mvrf5qd4_dc258057] pipeline start — 4106 uncovered tok, 26 messages, 2 batch(es) of ≤4096 tok
+[2026-10-30T21:28:29.639Z] server: [extraction chat_mvrf5qd4_dc258057#1] extractor starting (192 markdown lines)
+[2026-10-30T21:29:04.336Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-10-30T21:29:04.337Z] server: [extraction chat_mvrf5qd4_dc258057#1] extractor done in 34698ms
+[2026-10-30T21:29:04.339Z] server: [extraction chat_mvrf5qd4_dc258057#1] auditor starting (12 propositions, 62 graph nodes)
+[2026-10-30T21:29:06.046Z] server: [extraction] auditor step 1: toolUse, tools: list_sessions
+[2026-10-30T21:29:08.093Z] server: [extraction] auditor step 2: toolUse, tools: list_propositions
+[2026-10-30T21:29:10.448Z] server: [extraction] auditor step 3: toolUse, tools: find, find, find, find, find, find
+[2026-10-30T21:29:11.940Z] server: [extraction] auditor step 4: toolUse, tools: submit_review
+[2026-10-30T21:29:11.940Z] server: [extraction chat_mvrf5qd4_dc258057#1] audit: 12 propositions through, 0 linked to existing nodes
+[2026-10-30T21:29:11.967Z] server: [extraction chat_mvrf5qd4_dc258057#1] auditor done in 7603ms
+[2026-10-30T21:29:12.045Z] server: [extraction chat_mvrf5qd4_dc258057#1] merged: 12 nodes, 1 chains
+[2026-10-30T21:29:12.057Z] server: [extraction chat_mvrf5qd4_dc258057#2] extractor starting (17 markdown lines, digest 15 lines)
+[2026-10-30T21:29:17.636Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-10-30T21:29:17.636Z] server: [extraction chat_mvrf5qd4_dc258057#2] extractor done in 5580ms
+[2026-10-30T21:29:17.637Z] server: [extraction chat_mvrf5qd4_dc258057#2] auditor starting (4 propositions, 74 graph nodes)
+[2026-10-30T21:29:18.655Z] server: [extraction] auditor step 1: toolUse, tools: list_sessions
+[2026-10-30T21:29:20.088Z] server: [extraction] auditor step 2: toolUse, tools: list_propositions
+[2026-10-30T21:29:24.375Z] server: [extraction] auditor step 3: toolUse, tools: find, find, find, find, find
+[2026-10-30T21:29:25.724Z] server: [extraction] auditor step 4: toolUse, tools: submit_review
+[2026-10-30T21:29:25.724Z] server: [extraction chat_mvrf5qd4_dc258057#2] audit: 4 propositions through, 0 linked to existing nodes
+[2026-10-30T21:29:25.724Z] server: [extraction chat_mvrf5qd4_dc258057#2] auditor done in 8087ms
+[2026-10-30T21:29:25.812Z] server: [extraction chat_mvrf5qd4_dc258057#2] merged: 4 nodes, 2 chains
+[2026-10-30T21:29:25.823Z] server: [extraction chat_mvrf5qd4_dc258057] merged: 16 nodes, 3 chains (56188ms total, 2 batch job(s))
+[2026-10-31T13:30:54.677Z] starting server: /tmp/.mount_LearnH4bBfP6/resources/server/standalone/server.js
+[2026-10-31T13:30:54.698Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-10-31T13:30:55.148Z] server: ▲ Next.js 16.4.3
+[2026-10-31T13:30:55.149Z] server: - Local:         http://127.0.0.1:38381
+[2026-10-31T13:30:55.149Z] server: - Network:       http://127.0.0.1:38381
+[2026-10-31T13:30:55.149Z] server: ✓ Ready in 0ms
+[2026-10-31T13:30:55.153Z] server: ✓ Running next.config took 1.9ms
+[2026-10-31T13:30:56.672Z] server up: http://127.0.0.1:38381
+[2026-10-31T13:30:56.887Z] window open: http://127.0.0.1:38381
+[2026-10-31T13:30:56.888Z] updater: Checking for update
+[2026-10-31T13:30:58.983Z] updater: Update for version 0.4.0 is not available (latest version: 0.4.0, downgrade is disallowed).
+[2026-11-02T16:58:43.862Z] starting server: /tmp/.mount_LearnH4DwXFn/resources/server/standalone/server.js
+[2026-11-02T16:58:43.886Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-02T16:58:44.340Z] server: ▲ Next.js 16.4.3
+[2026-11-02T16:58:44.341Z] server: - Local:         http://127.0.0.1:38587
+[2026-11-02T16:58:44.341Z] server: - Network:       http://127.0.0.1:38587
+[2026-11-02T16:58:44.341Z] server: ✓ Ready in 0ms
+[2026-11-02T16:58:44.344Z] server: ✓ Running next.config took 1.7ms
+[2026-11-02T16:58:45.853Z] server up: http://127.0.0.1:38587
+[2026-11-02T16:58:46.065Z] window open: http://127.0.0.1:38587
+[2026-11-02T16:58:46.065Z] updater: Checking for update
+[2026-11-02T16:58:48.390Z] updater: Found version 0.4.1 (url: LearnHarness-0.4.1-x86_64.AppImage, LearnHarness-0.4.1-amd64.deb)
+[2026-11-02T16:58:48.390Z] updater: Downloading update from LearnHarness-0.4.1-x86_64.AppImage, LearnHarness-0.4.1-amd64.deb
+[2026-11-02T16:58:48.398Z] updater: Cached update sha512 checksum doesn't match the latest available update. New update must be downloaded. Cached: d+MzCd899d36S/NW3j1C3WZywikBrAlq6Pwp3vgLoRtjvH8l91+2rjbNttXMXxe0/B38FW1fwKUQPsjQkuunVQ==, expected: bo9F7+mC7UFk0e1FStlrgyU5Qfl8PG/UIKGVOqXlzBw7JEcBbVrN0gq4IPi2WdwD65fVXAnfiIE9FPJVSlYxmA==. Directory for cached update will be cleaned
+[2026-11-02T16:58:48.847Z] updater: File has 531 changed blocks
+[2026-11-02T16:58:48.877Z] updater: Full: 178,193.52 KB, To download: 10,442.86 KB (6%)
+[2026-11-02T16:58:48.880Z] updater: Differential download: https://github.com/amosblomqvist/learnharness/releases/download/v0.4.1/LearnHarness-0.4.1-x86_64.AppImage
+[2026-11-02T16:58:48.988Z] updater: Redirect to https://release-assets.githubusercontent.com/github-production-release-asset/1422597771/6ff4a5fd-7bb8-4b26-a74a-78d653412879
+[2026-11-02T16:58:53.172Z] updater: New version 0.4.1 has been downloaded to /home/noxz/.cache/learnharness-updater/pending/LearnHarness-0.4.1-x86_64.AppImage
+[2026-11-02T16:58:53.173Z] update downloaded: 0.4.1 — banner shown
+[2026-11-02T16:59:05.336Z] updater: Install on explicit quitAndInstall
+[2026-11-02T16:59:05.336Z] updater: Install: isSilent: false, isForceRunAfter: true
+[2026-11-02T16:59:05.372Z] updater: Executing: /home/noxz/AppImages/LearnHarness-0.4.1-x86_64.AppImage with args: 
+[2026-11-02T16:59:05.425Z] updater: Update installer has already been triggered. Quitting application.
+[2026-11-02T16:59:07.815Z] starting server: /tmp/.mount_LearnHP0q3OI/resources/server/standalone/server.js
+[2026-11-02T16:59:07.840Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-02T16:59:08.298Z] server: ▲ Next.js 16.4.3
+[2026-11-02T16:59:08.298Z] server: - Local:         http://127.0.0.1:38001
+[2026-11-02T16:59:08.298Z] server: - Network:       http://127.0.0.1:38001
+[2026-11-02T16:59:08.299Z] server: ✓ Ready in 0ms
+[2026-11-02T16:59:08.302Z] server: ✓ Running next.config took 1.9ms
+[2026-11-02T16:59:09.801Z] server up: http://127.0.0.1:38001
+[2026-11-02T16:59:10.011Z] window open: http://127.0.0.1:38001
+[2026-11-02T16:59:10.011Z] updater: Checking for update
+[2026-11-02T16:59:11.955Z] updater: Update for version 0.4.1 is not available (latest version: 0.4.1, downgrade is disallowed).
+[2026-11-02T17:47:50.349Z] server: [extraction chat_mvlwpmbz_f83b3b50] pipeline start — 4259 uncovered tok, 10 messages, 2 batch(es) of ≤4096 tok
+[2026-11-02T17:47:50.352Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor starting (205 markdown lines, digest 96 lines)
+[2026-11-02T17:49:23.263Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-02T17:49:23.265Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor done in 92913ms
+[2026-11-02T17:49:23.266Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor starting (19 propositions, 78 graph nodes)
+[2026-11-02T17:49:38.428Z] server: [extraction] auditor step 1: toolUse, tools: submit_review
+[2026-11-02T17:49:38.429Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] audit: 19 propositions through, 3 linked to existing nodes
+[2026-11-02T17:49:38.429Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor done in 15163ms
+[2026-11-02T17:49:38.564Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] merged: 16 nodes, 8 chains
+[2026-11-02T17:49:38.600Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor starting (36 markdown lines, digest 119 lines)
+[2026-11-02T17:49:54.787Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-02T17:49:54.788Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor done in 16188ms
+[2026-11-02T17:49:54.789Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor starting (5 propositions, 94 graph nodes)
+[2026-11-02T17:49:59.625Z] server: [extraction] auditor step 1: toolUse, tools: find_candidates, list_sessions
+[2026-11-02T17:50:01.571Z] server: [extraction] auditor step 2: toolUse, tools: list_propositions
+[2026-11-02T17:50:04.439Z] server: [extraction] auditor step 3: toolUse, tools: submit_review
+[2026-11-02T17:50:04.440Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] audit: 5 propositions through, 3 linked to existing nodes
+[2026-11-02T17:50:04.440Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor done in 9651ms
+[2026-11-02T17:50:04.580Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] merged: 2 nodes, 1 chains
+[2026-11-02T17:50:04.614Z] server: [extraction chat_mvlwpmbz_f83b3b50] merged: 18 nodes, 9 chains (134276ms total, 2 batch job(s))
+[2026-11-04T01:48:19.917Z] starting server: /tmp/.mount_LearnHqcsN0f/resources/server/standalone/server.js
+[2026-11-04T01:48:19.938Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-04T01:48:20.324Z] server: ▲ Next.js 16.4.3
+[2026-11-04T01:48:20.324Z] server: - Local:         http://127.0.0.1:37207
+[2026-11-04T01:48:20.325Z] server: - Network:       http://127.0.0.1:37207
+[2026-11-04T01:48:20.325Z] server: ✓ Ready in 0ms
+[2026-11-04T01:48:20.328Z] server: ✓ Running next.config took 2.0ms
+[2026-11-04T01:48:21.878Z] server up: http://127.0.0.1:37207
+[2026-11-04T01:48:22.088Z] window open: http://127.0.0.1:37207
+[2026-11-04T01:48:22.089Z] updater: Checking for update
+[2026-11-04T01:48:24.056Z] updater: Update for version 0.4.1 is not available (latest version: 0.4.1, downgrade is disallowed).
+[2026-11-04T03:16:52.216Z] server exited (code=null signal=SIGHUP)
+[2026-11-04T12:14:10.758Z] starting server: /tmp/.mount_LearnHmZwpKG/resources/server/standalone/server.js
+[2026-11-04T12:14:10.783Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-04T12:14:11.253Z] server: ▲ Next.js 16.4.3
+[2026-11-04T12:14:11.254Z] server: - Local:         http://127.0.0.1:39531
+[2026-11-04T12:14:11.254Z] server: - Network:       http://127.0.0.1:39531
+[2026-11-04T12:14:11.255Z] server: ✓ Ready in 0ms
+[2026-11-04T12:14:11.258Z] server: ✓ Running next.config took 1.8ms
+[2026-11-04T12:14:12.777Z] server up: http://127.0.0.1:39531
+[2026-11-04T12:14:12.999Z] window open: http://127.0.0.1:39531
+[2026-11-04T12:14:13.000Z] updater: Checking for update
+[2026-11-04T12:14:15.091Z] updater: Update for version 0.4.1 is not available (latest version: 0.4.1, downgrade is disallowed).
+[2026-11-09T13:46:34.052Z] starting server: /tmp/.mount_LearnHmJVQ9O/resources/server/standalone/server.js
+[2026-11-09T13:46:34.066Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-09T13:46:34.474Z] server: ▲ Next.js 16.4.3
+[2026-11-09T13:46:34.474Z] server: - Local:         http://127.0.0.1:40785
+[2026-11-09T13:46:34.474Z] server: - Network:       http://127.0.0.1:40785
+[2026-11-09T13:46:34.475Z] server: ✓ Ready in 0ms
+[2026-11-09T13:46:34.478Z] server: ✓ Running next.config took 1.9ms
+[2026-11-09T13:46:36.011Z] server up: http://127.0.0.1:40785
+[2026-11-09T13:46:36.257Z] window open: http://127.0.0.1:40785
+[2026-11-09T13:46:36.257Z] updater: Checking for update
+[2026-11-09T13:46:44.321Z] updater: Found version 0.5.0 (url: LearnHarness-0.5.0-x86_64.AppImage, LearnHarness-0.5.0-amd64.deb)
+[2026-11-09T13:46:44.322Z] updater: Downloading update from LearnHarness-0.5.0-x86_64.AppImage, LearnHarness-0.5.0-amd64.deb
+[2026-11-09T13:46:44.328Z] updater: Cached update sha512 checksum doesn't match the latest available update. New update must be downloaded. Cached: bo9F7+mC7UFk0e1FStlrgyU5Qfl8PG/UIKGVOqXlzBw7JEcBbVrN0gq4IPi2WdwD65fVXAnfiIE9FPJVSlYxmA==, expected: 9Ks/VTP0oSCKl41jR2dqVnr11Yr5QJtqzl8l0MNcCYAq7uAlGZAjLdOBMVVmAPvnjbMmDPwhG1y+jJS/OcDE2w==. Directory for cached update will be cleaned
+[2026-11-09T13:46:44.650Z] updater: File has 523 changed blocks
+[2026-11-09T13:46:44.683Z] updater: Full: 178,485.78 KB, To download: 10,729.35 KB (6%)
+[2026-11-09T13:46:44.686Z] updater: Differential download: https://github.com/amosblomqvist/learnharness/releases/download/v0.5.0/LearnHarness-0.5.0-x86_64.AppImage
+[2026-11-09T13:46:44.774Z] updater: Redirect to https://release-assets.githubusercontent.com/github-production-release-asset/1422597771/2b4b12b7-3d05-4d37-9f0e-e6e5a3a4db06
+[2026-11-09T13:46:51.987Z] updater: New version 0.5.0 has been downloaded to /home/noxz/.cache/learnharness-updater/pending/LearnHarness-0.5.0-x86_64.AppImage
+[2026-11-09T13:46:51.988Z] update downloaded: 0.5.0 — banner shown
+[2026-11-09T13:47:29.832Z] updater: Auto install update on quit
+[2026-11-09T13:47:29.833Z] updater: Install: isSilent: true, isForceRunAfter: false
+[2026-11-13T13:21:16.772Z] starting server: /tmp/.mount_LearnHXkuJoa/resources/server/standalone/server.js
+[2026-11-13T13:21:16.796Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-13T13:21:17.258Z] server: ▲ Next.js 16.4.3
+[2026-11-13T13:21:17.258Z] server: - Local:         http://127.0.0.1:38001
+[2026-11-13T13:21:17.258Z] server: - Network:       http://127.0.0.1:38001
+[2026-11-13T13:21:17.259Z] server: ✓ Ready in 0ms
+[2026-11-13T13:21:17.262Z] server: ✓ Running next.config took 1.7ms
+[2026-11-13T13:21:18.802Z] server up: http://127.0.0.1:38001
+[2026-11-13T13:21:19.016Z] window open: http://127.0.0.1:38001
+[2026-11-13T13:21:19.017Z] updater: Checking for update
+[2026-11-13T13:21:21.426Z] updater: Found version 0.6.1 (url: LearnHarness-0.6.1-x86_64.AppImage, LearnHarness-0.6.1-amd64.deb)
+[2026-11-13T13:21:21.426Z] updater: Downloading update from LearnHarness-0.6.1-x86_64.AppImage, LearnHarness-0.6.1-amd64.deb
+[2026-11-13T13:21:21.433Z] updater: Cached update sha512 checksum doesn't match the latest available update. New update must be downloaded. Cached: 9Ks/VTP0oSCKl41jR2dqVnr11Yr5QJtqzl8l0MNcCYAq7uAlGZAjLdOBMVVmAPvnjbMmDPwhG1y+jJS/OcDE2w==, expected: qf1GEpQA9s3i+d3xiy8li6cp53JUjDbRFHTVJt4FvJvQ9Ma0O0SaranirxPunFNouP6P8wmAVo5K6oG8NvPN5A==. Directory for cached update will be cleaned
+[2026-11-13T13:21:21.913Z] updater: File has 1262 changed blocks
+[2026-11-13T13:21:21.945Z] updater: Full: 192,172.45 KB, To download: 26,103.63 KB (14%)
+[2026-11-13T13:21:21.947Z] updater: Differential download: https://github.com/amosblomqvist/learnharness/releases/download/v0.6.1/LearnHarness-0.6.1-x86_64.AppImage
+[2026-11-13T13:21:22.057Z] updater: Redirect to https://release-assets.githubusercontent.com/github-production-release-asset/1422597771/f8c343c0-d6d6-428a-aa80-35c80af3d48a
+[2026-11-13T13:21:28.807Z] updater: New version 0.6.1 has been downloaded to /home/noxz/.cache/learnharness-updater/pending/LearnHarness-0.6.1-x86_64.AppImage
+[2026-11-13T13:21:28.808Z] update downloaded: 0.6.1 — banner shown
+[2026-11-13T13:21:36.034Z] updater: Install on explicit quitAndInstall
+[2026-11-13T13:21:36.034Z] updater: Install: isSilent: false, isForceRunAfter: true
+[2026-11-13T13:21:36.046Z] updater: Executing: /home/noxz/AppImages/LearnHarness-0.6.1-x86_64.AppImage with args: 
+[2026-11-13T13:21:36.066Z] updater: Update installer has already been triggered. Quitting application.
+[2026-11-13T13:21:38.510Z] starting server: /tmp/.mount_LearnHzKrkes/resources/server/standalone/server.js
+[2026-11-13T13:21:38.532Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-13T13:21:38.972Z] server: ▲ Next.js 16.4.3
+[2026-11-13T13:21:38.972Z] server: - Local:         http://127.0.0.1:40293
+[2026-11-13T13:21:38.972Z] server: - Network:       http://127.0.0.1:40293
+[2026-11-13T13:21:38.973Z] server: ✓ Ready in 0ms
+[2026-11-13T13:21:38.976Z] server: ✓ Running next.config took 1.8ms
+[2026-11-13T13:21:40.958Z] server up: http://127.0.0.1:40293
+[2026-11-13T13:21:41.167Z] window open: http://127.0.0.1:40293
+[2026-11-13T13:21:41.167Z] updater: Checking for update
+[2026-11-13T13:21:43.420Z] updater: Update for version 0.6.1 is not available (latest version: 0.6.1, downgrade is disallowed).
+[2026-11-13T15:15:28.718Z] server: [extraction chat_mvlwpmbz_f83b3b50] pipeline start — 5195 uncovered tok, 10 messages, 2 batch(es) of ≤4096 tok
+[2026-11-13T15:15:28.721Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor starting (228 markdown lines, digest 122 lines)
+[2026-11-13T15:16:04.631Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-13T15:16:04.635Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor done in 35914ms
+[2026-11-13T15:16:04.636Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor starting (14 propositions, 96 graph nodes)
+[2026-11-13T15:16:18.148Z] server: [extraction] auditor step 1: toolUse, tools: submit_review
+[2026-11-13T15:16:18.149Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] audit: 14 propositions through, 1 linked to existing nodes
+[2026-11-13T15:16:18.149Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor done in 13513ms
+[2026-11-13T15:16:18.322Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] merged: 13 nodes, 10 chains
+[2026-11-13T15:16:18.413Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor starting (118 markdown lines, digest 145 lines)
+[2026-11-13T15:16:38.748Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-13T15:16:38.748Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor done in 20335ms
+[2026-11-13T15:16:38.749Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor starting (1 propositions, 109 graph nodes)
+[2026-11-13T15:16:41.332Z] server: [extraction] auditor step 1: toolUse, tools: submit_review
+[2026-11-13T15:16:41.332Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] audit: 1 propositions through, 1 linked to existing nodes
+[2026-11-13T15:16:41.332Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor done in 2583ms
+[2026-11-13T15:16:41.530Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] merged: 0 nodes, 0 chains
+[2026-11-13T15:16:41.619Z] server: [extraction chat_mvlwpmbz_f83b3b50] merged: 13 nodes, 10 chains (72928ms total, 2 batch job(s))
+[2026-11-15T13:27:24.548Z] starting server: /tmp/.mount_LearnHHYrBty/resources/server/standalone/server.js
+[2026-11-15T13:27:24.561Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-15T13:27:24.954Z] server: ▲ Next.js 16.4.3
+[2026-11-15T13:27:24.954Z] server: - Local:         http://127.0.0.1:35391
+[2026-11-15T13:27:24.954Z] server: - Network:       http://127.0.0.1:35391
+[2026-11-15T13:27:24.955Z] server: ✓ Ready in 0ms
+[2026-11-15T13:27:24.958Z] server: ✓ Running next.config took 1.7ms
+[2026-11-15T13:27:27.008Z] server up: http://127.0.0.1:35391
+[2026-11-15T13:27:27.232Z] window open: http://127.0.0.1:35391
+[2026-11-15T13:27:27.233Z] updater: Checking for update
+[2026-11-15T13:27:29.894Z] updater: Update for version 0.6.1 is not available (latest version: 0.6.1, downgrade is disallowed).
+[2026-11-15T15:07:33.549Z] server: [extraction chat_mvlwpmbz_f83b3b50] pipeline start — 4192 uncovered tok, 9 messages, 2 batch(es) of ≤4096 tok
+[2026-11-15T15:07:33.551Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor starting (230 markdown lines, digest 145 lines)
+[2026-11-15T15:08:16.633Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-15T15:08:16.638Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor done in 43087ms
+[2026-11-15T15:08:16.639Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor starting (21 propositions, 109 graph nodes)
+[2026-11-15T15:08:27.009Z] server: [extraction] auditor step 1: toolUse, tools: list_propositions
+[2026-11-15T15:09:46.130Z] server: [extraction] auditor step 2: toolUse, tools: submit_review
+[2026-11-15T15:09:46.131Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] audit: 21 propositions through, 3 linked to existing nodes
+[2026-11-15T15:09:46.131Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor done in 89492ms
+[2026-11-15T15:09:46.377Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] merged: 18 nodes, 15 chains
+[2026-11-15T15:09:46.470Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor starting (11 markdown lines, digest 178 lines)
+[2026-11-15T15:10:42.223Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-15T15:10:42.224Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor done in 55754ms
+[2026-11-15T15:10:42.225Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor starting (4 propositions, 127 graph nodes)
+[2026-11-15T15:10:46.523Z] server: [extraction] auditor step 1: toolUse, tools: submit_review
+[2026-11-15T15:10:46.523Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] audit: 4 propositions through, 1 linked to existing nodes
+[2026-11-15T15:10:46.550Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor done in 4298ms
+[2026-11-15T15:10:46.740Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] merged: 3 nodes, 3 chains
+[2026-11-15T15:10:46.832Z] server: [extraction chat_mvlwpmbz_f83b3b50] merged: 21 nodes, 18 chains (193313ms total, 2 batch job(s))
+[2026-11-16T02:46:45.545Z] starting server: /tmp/.mount_LearnHDYwTi8/resources/server/standalone/server.js
+[2026-11-16T02:46:45.558Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-16T02:46:45.966Z] server: ▲ Next.js 16.4.3
+[2026-11-16T02:46:45.966Z] server: - Local:         http://127.0.0.1:37465
+[2026-11-16T02:46:45.966Z] server: - Network:       http://127.0.0.1:37465
+[2026-11-16T02:46:45.967Z] server: ✓ Ready in 0ms
+[2026-11-16T02:46:45.970Z] server: ✓ Running next.config took 1.6ms
+[2026-11-16T02:46:47.979Z] server up: http://127.0.0.1:37465
+[2026-11-16T02:46:48.190Z] window open: http://127.0.0.1:37465
+[2026-11-16T02:46:48.190Z] updater: Checking for update
+[2026-11-16T02:46:50.666Z] updater: Update for version 0.6.1 is not available (latest version: 0.6.1, downgrade is disallowed).
+[2026-11-16T13:36:02.643Z] starting server: /tmp/.mount_LearnHFN0LHL/resources/server/standalone/server.js
+[2026-11-16T13:36:02.657Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-16T13:36:03.060Z] server: ▲ Next.js 16.4.3
+[2026-11-16T13:36:03.061Z] server: - Local:         http://127.0.0.1:38217
+[2026-11-16T13:36:03.061Z] server: - Network:       http://127.0.0.1:38217
+[2026-11-16T13:36:03.062Z] server: ✓ Ready in 0ms
+[2026-11-16T13:36:03.065Z] server: ✓ Running next.config took 1.8ms
+[2026-11-16T13:36:05.133Z] server up: http://127.0.0.1:38217
+[2026-11-16T13:36:05.356Z] window open: http://127.0.0.1:38217
+[2026-11-16T13:36:05.356Z] updater: Checking for update
+[2026-11-16T13:36:07.552Z] updater: Update for version 0.6.1 is not available (latest version: 0.6.1, downgrade is disallowed).
+[2026-11-16T23:40:08.539Z] starting server: /tmp/.mount_LearnHiaoUX9/resources/server/standalone/server.js
+[2026-11-16T23:40:08.553Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-16T23:40:08.946Z] server: ▲ Next.js 16.4.3
+[2026-11-16T23:40:08.946Z] server: - Local:         http://127.0.0.1:33977
+[2026-11-16T23:40:08.947Z] server: - Network:       http://127.0.0.1:33977
+[2026-11-16T23:40:08.947Z] server: ✓ Ready in 0ms
+[2026-11-16T23:40:08.950Z] server: ✓ Running next.config took 1.7ms
+[2026-11-16T23:40:10.985Z] server up: http://127.0.0.1:33977
+[2026-11-16T23:40:11.194Z] window open: http://127.0.0.1:33977
+[2026-11-16T23:40:11.195Z] updater: Checking for update
+[2026-11-16T23:40:13.856Z] updater: Update for version 0.6.1 is not available (latest version: 0.6.1, downgrade is disallowed).
+[2026-11-17T22:34:29.340Z] starting server: /tmp/.mount_LearnHDDrptB/resources/server/standalone/server.js
+[2026-11-17T22:34:29.353Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-17T22:34:29.745Z] server: ▲ Next.js 16.4.3
+[2026-11-17T22:34:29.745Z] server: - Local:         http://127.0.0.1:46029
+[2026-11-17T22:34:29.745Z] server: - Network:       http://127.0.0.1:46029
+[2026-11-17T22:34:29.746Z] server: ✓ Ready in 0ms
+[2026-11-17T22:34:29.749Z] server: ✓ Running next.config took 1.8ms
+[2026-11-17T22:34:31.784Z] server up: http://127.0.0.1:46029
+[2026-11-17T22:34:32.006Z] window open: http://127.0.0.1:46029
+[2026-11-17T22:34:32.006Z] updater: Checking for update
+[2026-11-17T22:34:34.274Z] updater: Update for version 0.6.1 is not available (latest version: 0.6.1, downgrade is disallowed).
+[2026-11-18T01:23:16.939Z] server: [extraction chat_mvlwpmbz_f83b3b50] pipeline start — 4384 uncovered tok, 14 messages, 2 batch(es) of ≤4096 tok
+[2026-11-18T01:23:16.944Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor starting (191 markdown lines, digest 184 lines)
+[2026-11-18T01:23:51.090Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-18T01:23:51.093Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor done in 34149ms
+[2026-11-18T01:23:51.094Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor starting (17 propositions, 130 graph nodes)
+[2026-11-18T01:24:03.004Z] server: [extraction] auditor step 1: toolUse, tools: find_candidates
+[2026-11-18T01:24:11.002Z] server: [extraction] auditor step 2: toolUse, tools: submit_review
+[2026-11-18T01:24:11.003Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] audit: 17 propositions through, 2 linked to existing nodes
+[2026-11-18T01:24:11.004Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor done in 19909ms
+[2026-11-18T01:24:11.305Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] merged: 15 nodes, 11 chains
+[2026-11-18T01:24:11.512Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor starting (39 markdown lines, digest 210 lines)
+[2026-11-18T01:24:27.016Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-18T01:24:27.017Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor done in 15505ms
+[2026-11-18T01:24:27.019Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor starting (6 propositions, 145 graph nodes)
+[2026-11-18T01:24:32.298Z] server: [extraction] auditor step 1: toolUse, tools: find_candidates
+[2026-11-18T01:24:34.257Z] server: [extraction] auditor step 2: toolUse, tools: submit_review
+[2026-11-18T01:24:34.258Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] audit: 6 propositions through, 0 linked to existing nodes
+[2026-11-18T01:24:34.258Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor done in 7239ms
+[2026-11-18T01:24:34.573Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] merged: 6 nodes, 5 chains
+[2026-11-18T01:24:34.784Z] server: [extraction chat_mvlwpmbz_f83b3b50] merged: 21 nodes, 16 chains (77905ms total, 2 batch job(s))
+[2026-11-18T12:17:02.359Z] starting server: /tmp/.mount_LearnH9O0OQT/resources/server/standalone/server.js
+[2026-11-18T12:17:02.384Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-18T12:17:02.829Z] server: ▲ Next.js 16.4.3
+[2026-11-18T12:17:02.830Z] server: - Local:         http://127.0.0.1:36663
+[2026-11-18T12:17:02.830Z] server: - Network:       http://127.0.0.1:36663
+[2026-11-18T12:17:02.831Z] server: ✓ Ready in 0ms
+[2026-11-18T12:17:02.834Z] server: ✓ Running next.config took 2.0ms
+[2026-11-18T12:17:04.895Z] server up: http://127.0.0.1:36663
+[2026-11-18T12:17:05.115Z] window open: http://127.0.0.1:36663
+[2026-11-18T12:17:05.116Z] updater: Checking for update
+[2026-11-18T12:17:07.604Z] updater: Update for version 0.6.1 is not available (latest version: 0.6.1, downgrade is disallowed).
+[2026-11-18T12:27:11.346Z] server: [extraction chat_mvlwpmbz_f83b3b50] pipeline start — 6820 uncovered tok, 9 messages, 2 batch(es) of ≤4096 tok
+[2026-11-18T12:27:11.353Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor starting (198 markdown lines, digest 221 lines)
+[2026-11-18T12:27:38.721Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-18T12:27:38.726Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] extractor done in 27373ms
+[2026-11-18T12:27:38.728Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor starting (14 propositions, 151 graph nodes)
+[2026-11-18T12:27:55.452Z] server: [extraction] auditor step 1: toolUse, tools: find_candidates
+[2026-11-18T12:28:16.021Z] server: [extraction] auditor step 2: toolUse, tools: submit_review
+[2026-11-18T12:28:16.023Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] audit: 14 propositions through, 4 linked to existing nodes
+[2026-11-18T12:28:16.023Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] auditor done in 37295ms
+[2026-11-18T12:28:16.398Z] server: [extraction chat_mvlwpmbz_f83b3b50#1] merged: 10 nodes, 8 chains
+[2026-11-18T12:28:16.620Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor starting (333 markdown lines, digest 238 lines)
+[2026-11-18T12:28:30.396Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-11-18T12:28:30.397Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] extractor done in 13777ms
+[2026-11-18T12:28:30.399Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor starting (2 propositions, 161 graph nodes)
+[2026-11-18T12:28:54.247Z] server: [extraction] auditor step 1: toolUse, tools: submit_review
+[2026-11-18T12:28:54.248Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] audit: 2 propositions through, 2 linked to existing nodes
+[2026-11-18T12:28:54.248Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] auditor done in 23849ms
+[2026-11-18T12:28:54.587Z] server: [extraction chat_mvlwpmbz_f83b3b50#2] merged: 0 nodes, 2 chains
+[2026-11-18T12:28:54.800Z] server: [extraction chat_mvlwpmbz_f83b3b50] merged: 10 nodes, 10 chains (103516ms total, 2 batch job(s))
+[2026-11-18T18:37:33.877Z] starting server: /tmp/.mount_LearnHuQhnMr/resources/server/standalone/server.js
+[2026-11-18T18:37:33.891Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-11-18T18:37:34.285Z] server: ▲ Next.js 16.4.3
+[2026-11-18T18:37:34.286Z] server: - Local:         http://127.0.0.1:33523
+[2026-11-18T18:37:34.286Z] server: - Network:       http://127.0.0.1:33523
+[2026-11-18T18:37:34.287Z] server: ✓ Ready in 0ms
+[2026-11-18T18:37:34.290Z] server: ✓ Running next.config took 2ms
+[2026-11-18T18:37:36.325Z] server up: http://127.0.0.1:33523
+[2026-11-18T18:37:36.545Z] window open: http://127.0.0.1:33523
+[2026-11-18T18:37:36.545Z] updater: Checking for update
+[2026-11-18T18:37:38.983Z] updater: Update for version 0.6.1 is not available (latest version: 0.6.1, downgrade is disallowed).
+[2026-12-13T21:50:20.236Z] starting server: /tmp/.mount_LearnH7clrqN/resources/server/standalone/server.js
+[2026-12-13T21:50:20.249Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-12-13T21:50:20.654Z] server: ▲ Next.js 16.4.3
+[2026-12-13T21:50:20.655Z] server: - Local:         http://127.0.0.1:45043
+[2026-12-13T21:50:20.655Z] server: - Network:       http://127.0.0.1:45043
+[2026-12-13T21:50:20.656Z] server: ✓ Ready in 0ms
+[2026-12-13T21:50:20.659Z] server: ✓ Running next.config took 1.7ms
+[2026-12-13T21:50:22.721Z] server up: http://127.0.0.1:45043
+[2026-12-13T21:50:22.938Z] window open: http://127.0.0.1:45043
+[2026-12-13T21:50:22.939Z] updater: Checking for update
+[2026-12-13T21:50:25.307Z] updater: Found version 0.8.0 (url: LearnHarness-0.8.0-x86_64.AppImage, LearnHarness-0.8.0-amd64.deb)
+[2026-12-13T21:50:25.307Z] updater: Downloading update from LearnHarness-0.8.0-x86_64.AppImage, LearnHarness-0.8.0-amd64.deb
+[2026-12-13T21:50:25.314Z] updater: Cached update sha512 checksum doesn't match the latest available update. New update must be downloaded. Cached: qf1GEpQA9s3i+d3xiy8li6cp53JUjDbRFHTVJt4FvJvQ9Ma0O0SaranirxPunFNouP6P8wmAVo5K6oG8NvPN5A==, expected: HKEroSeJAsRgvcy8nebqRCrp50HU0zGkjMYU/xx3YUsIXBlfo6c9FZ0UZtyzmm5kEDSQIwf0Xc7rvAVCoR/bMg==. Directory for cached update will be cleaned
+[2026-12-13T21:50:25.720Z] updater: File has 1159 changed blocks
+[2026-12-13T21:50:25.752Z] updater: Full: 192,011.28 KB, To download: 24,113.66 KB (13%)
+[2026-12-13T21:50:25.755Z] updater: Differential download: https://github.com/amosblomqvist/learnharness/releases/download/v0.8.0/LearnHarness-0.8.0-x86_64.AppImage
+[2026-12-13T21:50:25.844Z] updater: Redirect to https://release-assets.githubusercontent.com/github-production-release-asset/1422597771/c091f730-4e3d-4685-af64-12662e307eea
+[2026-12-13T21:50:31.088Z] updater: New version 0.8.0 has been downloaded to /home/noxz/.cache/learnharness-updater/pending/LearnHarness-0.8.0-x86_64.AppImage
+[2026-12-13T21:50:31.089Z] update downloaded: 0.8.0 — banner shown
+[2026-12-13T21:50:35.017Z] updater: Install on explicit quitAndInstall
+[2026-12-13T21:50:35.017Z] updater: Install: isSilent: false, isForceRunAfter: true
+[2026-12-13T21:50:35.024Z] updater: Executing: /home/noxz/AppImages/LearnHarness-0.8.0-x86_64.AppImage with args: 
+[2026-12-13T21:50:35.044Z] updater: Update installer has already been triggered. Quitting application.
+[2026-12-13T21:50:37.305Z] starting server: /tmp/.mount_LearnHwCn6Zv/resources/server/standalone/server.js
+[2026-12-13T21:50:37.317Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-12-13T21:50:37.800Z] server: ▲ Next.js 16.4.6
+[2026-12-13T21:50:37.801Z] server: - Local:         http://127.0.0.1:40467
+[2026-12-13T21:50:37.801Z] server: - Network:       http://127.0.0.1:40467
+[2026-12-13T21:50:37.801Z] server: ✓ Ready in 0ms
+[2026-12-13T21:50:37.804Z] server: ✓ Running next.config took 1.7ms
+[2026-12-13T21:50:39.908Z] server up: http://127.0.0.1:40467
+[2026-12-13T21:50:40.122Z] window open: http://127.0.0.1:40467
+[2026-12-13T21:50:40.123Z] updater: Checking for update
+[2026-12-13T21:50:41.404Z] updater: Update for version 0.8.0 is not available (latest version: 0.8.0, downgrade is disallowed).
+[2026-12-13T21:58:00.259Z] server: [extraction chat_mvn7pl1l_a183b9ea] pipeline start — 4331 uncovered tok, 10 messages, 2 batch(es) of ≤4096 tok
+[2026-12-13T21:58:00.262Z] server: [extraction chat_mvn7pl1l_a183b9ea#1] extractor starting (150 markdown lines)
+[2026-12-13T21:58:19.478Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-12-13T21:58:19.480Z] server: [extraction chat_mvn7pl1l_a183b9ea#1] extractor done in 19218ms
+[2026-12-13T21:58:19.481Z] server: [extraction chat_mvn7pl1l_a183b9ea#1] auditor starting (17 propositions, 161 graph nodes)
+[2026-12-13T21:58:21.376Z] server: [extraction] auditor step 1: toolUse, tools: list_sessions
+[2026-12-13T21:58:23.994Z] server: [extraction] auditor step 2: toolUse, tools: find_candidates
+[2026-12-13T21:58:25.212Z] server: [extraction] auditor step 3: toolUse, tools: submit_review
+[2026-12-13T21:58:25.212Z] server: [extraction chat_mvn7pl1l_a183b9ea#1] audit: 17 propositions through, 0 linked to existing nodes
+[2026-12-13T21:58:25.212Z] server: [extraction chat_mvn7pl1l_a183b9ea#1] auditor done in 5731ms
+[2026-12-13T21:58:25.519Z] server: [extraction chat_mvn7pl1l_a183b9ea#1] merged: 17 nodes, 8 chains
+[2026-12-13T21:58:25.535Z] server: [extraction chat_mvn7pl1l_a183b9ea#2] extractor starting (28 markdown lines, digest 27 lines)
+[2026-12-13T21:58:31.663Z] server: [extraction] extractor step 1: toolUse, tools: submit_findings
+[2026-12-13T21:58:31.664Z] server: [extraction chat_mvn7pl1l_a183b9ea#2] extractor done in 6129ms
+[2026-12-13T21:58:31.665Z] server: [extraction chat_mvn7pl1l_a183b9ea#2] auditor starting (1 propositions, 178 graph nodes)
+[2026-12-13T21:58:33.341Z] server: [extraction] auditor step 1: toolUse, tools: submit_review
+[2026-12-13T21:58:33.342Z] server: [extraction chat_mvn7pl1l_a183b9ea#2] audit: 1 propositions through, 1 linked to existing nodes
+[2026-12-13T21:58:33.342Z] server: [extraction chat_mvn7pl1l_a183b9ea#2] auditor done in 1676ms
+[2026-12-13T21:58:33.660Z] server: [extraction chat_mvn7pl1l_a183b9ea#2] merged: 0 nodes, 1 chains
+[2026-12-13T21:58:33.674Z] server: [extraction chat_mvn7pl1l_a183b9ea] merged: 17 nodes, 9 chains (33421ms total, 2 batch job(s))
+[2026-12-26T00:43:30.762Z] starting server: /tmp/.mount_LearnHHlowiH/resources/server/standalone/server.js
+[2026-12-26T00:43:30.777Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-12-26T00:43:31.270Z] server: ▲ Next.js 16.4.6
+[2026-12-26T00:43:31.270Z] server: - Local:         http://127.0.0.1:42225
+[2026-12-26T00:43:31.270Z] server: - Network:       http://127.0.0.1:42225
+[2026-12-26T00:43:31.271Z] server: ✓ Ready in 0ms
+[2026-12-26T00:43:31.275Z] server: ✓ Running next.config took 2ms
+[2026-12-26T00:43:22.587Z] server up: http://127.0.0.1:42225
+[2026-12-26T00:43:22.809Z] window open: http://127.0.0.1:42225
+[2026-12-26T00:43:22.809Z] updater: Checking for update
+[2026-12-26T00:43:25.162Z] updater: Found version 0.9.3 (url: LearnHarness-0.9.3-x86_64.AppImage, LearnHarness-0.9.3-amd64.deb)
+[2026-12-26T00:43:25.163Z] updater: Downloading update from LearnHarness-0.9.3-x86_64.AppImage, LearnHarness-0.9.3-amd64.deb
+[2026-12-26T00:43:25.166Z] updater: Cached update sha512 checksum doesn't match the latest available update. New update must be downloaded. Cached: HKEroSeJAsRgvcy8nebqRCrp50HU0zGkjMYU/xx3YUsIXBlfo6c9FZ0UZtyzmm5kEDSQIwf0Xc7rvAVCoR/bMg==, expected: UZgm1K03CJyWK6Lr6YN5wR9Qf/g8+29xezHn//cTwk5dGMjQhfkSmtEl/dtKnamgZZPk6lEElEkpaP+ALYRz9g==. Directory for cached update will be cleaned
+[2026-12-26T00:43:25.570Z] updater: File has 1432 changed blocks
+[2026-12-26T00:43:25.608Z] updater: Full: 196,183.68 KB, To download: 29,550.8 KB (15%)
+[2026-12-26T00:43:25.611Z] updater: Differential download: https://github.com/amosblomqvist/learnharness/releases/download/v0.9.3/LearnHarness-0.9.3-x86_64.AppImage
+[2026-12-26T00:43:25.710Z] updater: Redirect to https://release-assets.githubusercontent.com/github-production-release-asset/1422597771/e4f98dcd-751a-47a4-b13f-08f44daf90ac
+[2026-12-26T00:43:30.613Z] updater: New version 0.9.3 has been downloaded to /home/noxz/.cache/learnharness-updater/pending/LearnHarness-0.9.3-x86_64.AppImage
+[2026-12-26T00:43:30.614Z] update downloaded: 0.9.3 — banner shown
+[2026-12-26T00:43:48.959Z] updater: Install on explicit quitAndInstall
+[2026-12-26T00:43:48.959Z] updater: Install: isSilent: false, isForceRunAfter: true
+[2026-12-26T00:43:48.998Z] auto-update: AppImage renamed to /home/noxz/AppImages/LearnHarness-0.9.3-x86_64.AppImage; menu entries repointed: none
+[2026-12-26T00:43:48.998Z] updater: Executing: /home/noxz/AppImages/LearnHarness-0.9.3-x86_64.AppImage with args: 
+[2026-12-26T00:43:49.019Z] updater: Update installer has already been triggered. Quitting application.
+[2026-12-26T00:43:51.265Z] starting server: /tmp/.mount_LearnHmqt6SQ/resources/server/standalone/server.js
+[2026-12-26T00:43:51.277Z] data dir: /home/noxz/.config/LearnHarness/data · auth.json: present
+[2026-12-26T00:43:51.770Z] server: ▲ Next.js 16.4.6
+[2026-12-26T00:43:51.770Z] server: - Local:         http://127.0.0.1:35279
+[2026-12-26T00:43:51.770Z] server: - Network:       http://127.0.0.1:35279
+[2026-12-26T00:43:51.771Z] server: ✓ Ready in 0ms
+[2026-12-26T00:43:51.774Z] server: ✓ Running next.config took 2.0ms
+[2026-12-26T00:43:54.019Z] server up: http://127.0.0.1:35279
+[2026-12-26T00:43:54.235Z] window open: http://127.0.0.1:35279
+[2026-12-26T00:43:54.235Z] updater: Checking for update
+[2026-12-26T00:43:57.575Z] updater: Update for version 0.9.3 is not available (latest version: 0.9.3, downgrade is disallowed).

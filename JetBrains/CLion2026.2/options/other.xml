@@ -1,0 +1,83 @@
+<application>
+  <component name="FileEditorProviderManager">{}</component>
+  <component name="LangManager">
+    <option name="languageName" value="C++" />
+  </component>
+  <component name="NotRoamableUiSettings">
+    <option name="fontSize" value="13.0" />
+    <option name="ideScale" value="0.8" />
+    <option name="presentationModeIdeScale" value="1.75" />
+  </component>
+  <component name="PropertyService"><![CDATA[{
+  "keyToString": {
+    "CidrDebugProfileConversion": "true",
+    "LAST_CALCULATED_COLOR_INDEX_KEY": "8",
+    "Migrate.Cfg.Render.Doc": "true",
+    "Rad.Init.Cfg.1": "true",
+    "RunOnceActivity.AIPromoWindowAdvisorPreheat": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.RadMigrateLiveTemplates": "true",
+    "RunOnceActivity.TerminalFontSettingsService.fixStoredNonMonospacedFonts": "true",
+    "RunOnceActivity.TerminalOptionsProvider.TerminalEngineMigration.2026.1": "true",
+    "RunOnceActivity.TerminalOptionsProvider.appTitleMigration.2026.1.1": "true",
+    "RunOnceActivity.VFSInitializationConditionsToFusReporter": "true",
+    "RunOnceActivity.cache.folding.model.on.disk.true": "true",
+    "RunOnceActivity.cidr.test.framework.showIndexingAsTask": "true",
+    "RunOnceActivity.cidr.test.roots.only": "true",
+    "RunOnceActivity.git.modal.commit.toggle": "true",
+    "RunOnceActivity.radler.vfs.pollution.invalidation": "true",
+    "RunOnceActivity.reset.auto.reparse.settings.to.default": "true",
+    "RunOnceActivity.rust.first.ide.run": "true",
+    "ask.about.ctrl.y.shortcut.v2": "true",
+    "cef_cleanup_temporary_cache_folder": "/home/noxz/.cache/JetBrains/CLion2026.2/jcef_cache_temp",
+    "cef_version_last_used": "144",
+    "cidr.dap.debuggers.lastReportedMs": "1794196634061",
+    "cidr.debugger.profiles.settings.application.lastReportedMs": "1794196634061",
+    "cidr.debugger.profiles.state.application.lastReportedMs": "1794196634061",
+    "clion.initialConfigPerformed": "true",
+    "enter_selection_count": "5",
+    "evlsprt.262": "1a11f084c80",
+    "evlsprt3.262": "6",
+    "experimental.ui.on.first.startup": "true",
+    "fileTypeChangedCounter": "1",
+    "fontSizeToResetConsole": "13.0",
+    "fontSizeToResetEditor": "13.0",
+    "git.working.trees.number.of.projects.with.git": "5",
+    "got.it.tooltip.Plugins Auto-Update": "1",
+    "got.it.tooltip.settings.sync.in.settings": "1",
+    "got.it.tooltip.trial.state.widget.trial.started.got.it.id": "1",
+    "ide.islands.ab3": "true",
+    "ide.islands.new.darcula": "true",
+    "ift.hide.welcome.screen.promo": "true",
+    "llm.installer.last.toolwindow.state": "LLM_INSTALLER",
+    "migrated.non.roamable.values.from.general.settings": "true",
+    "previousColorScheme": "_@user_Islands Dark",
+    "python.packages.toolwindow.migrated.to.right.top.v2": "true",
+    "registry.to.advanced.settings.migration.build": "CL-262.10968.176",
+    "settings.new.badge.shown.count.configurable.group.editor": "2",
+    "trial.state.last.availability.check": "0",
+    "trial.state.last.state": "ACTIVE",
+    "ts.lib.d.ts.version": "6.0.3",
+    "whats.new.last.shown.version": "2026-2.3.1-10968-092ea95530fefa30df26b97cff4c56d157e9b74f"
+  },
+  "keyToStringList": {
+    "fileTypeDetectors": [
+      "com.intellij.ide.scratch.ScratchFileServiceImpl$Detector",
+      "com.jetbrains.rider.cpp.fileType.CppHeaderFileTypeDetector",
+      "com.intellij.docker.dockerFile.DockerFileTypeDetector",
+      "com.intellij.javascript.debugger.sourcemap.SourceMapFileType$MyFileTypeDetector",
+      "com.jetbrains.nodejs.util.NodeFileTypeDetector$JavaScriptFileTypeDetector",
+      "com.jetbrains.nodejs.util.NodeFileTypeDetector$TypeScriptFileTypeDetector",
+      "com.intellij.database.vfs.DbStorageFileType$Detector",
+      "org.jetbrains.plugins.textmate.TextMateFileType$TextMateFileDetector"
+    ]
+  }
+}]]></component>
+  <component name="ReworkedTerminalUsage">{
+  &quot;firstIdeSessionMoment&quot;: {
+    &quot;type&quot;: &quot;org.jetbrains.plugins.terminal.TerminalFirstIdeSessionMoment.Version&quot;,
+    &quot;build&quot;: &quot;CL-262.10968.176&quot;
+  }
+}</component>
+  <component name="TerminalAgentsState">{}</component>
+</application>

@@ -1,0 +1,32 @@
+{
+	"version": 1,
+	"dictation": {
+		"language": "es"
+	},
+	"appearance": {
+		"theme": "nvchad-onedark"
+	},
+	"models": {
+		"strong": {
+			"model": {
+				"provider": "openrouter",
+				"id": "deepseek/deepseek-v4.1-flash"
+			},
+			"thinkingLevel": "low"
+		},
+		"cheap": {
+			"model": {
+				"provider": "openrouter",
+				"id": "deepseek/deepseek-v4.1-flash-1017"
+			},
+			"thinkingLevel": "low"
+		},
+		"vision": {
+			"model": {
+				"provider": "openrouter",
+				"id": "z-ai/glm-5.3-flash"
+			},
+			"thinkingLevel": "high"
+		}
+	}
+}

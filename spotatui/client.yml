@@ -1,0 +1,10 @@
+client_id: 45eda030ac204bccbc4ae1f73f27d3c2
+fallback_client_id: d420a117a32841c2b3474932e49fb54b
+client_secret: ''
+setup_version: 2
+device_id: 5a937411-31a2-4776-a714-1278094cebea
+port: 8888
+enable_streaming: true
+streaming_device_name: spotatui
+streaming_bitrate: 320
+streaming_audio_cache: false

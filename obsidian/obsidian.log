@@ -1,0 +1,48 @@
+2026-10-10 21:40:49 Loaded main app package /usr/lib/obsidian/obsidian.asar
+2026-10-10 21:40:50 Checking for update using Github
+2026-10-10 21:41:03 Success.
+2026-10-10 21:41:03 Latest version is 1.14.4
+2026-10-10 21:41:03 App is up to date.
+2026-10-10 21:42:01 Loaded main app package /usr/lib/obsidian/obsidian.asar
+2026-10-10 21:42:02 Checking for update using Github
+2026-10-10 21:42:02 Success.
+2026-10-10 21:42:02 Latest version is 1.14.4
+2026-10-10 21:42:02 App is up to date.
+2026-10-23 02:49:58 Loaded main app package /usr/lib/obsidian/obsidian.asar
+2026-10-23 02:49:58 Checking for update using Github
+2026-10-23 02:49:58 Success.
+2026-10-23 02:49:58 Latest version is 1.14.5
+2026-10-23 02:49:58 Downloading update from https://github.com/obsidianmd/obsidian-releases/releases/download/v1.14.5/obsidian-1.14.5.asar.gz
+2026-10-23 02:50:00 Verifying hash & signature. Size= 9462500
+2026-10-23 02:50:00 Saving file
+2026-10-23 02:50:00 Update complete.
+2026-10-24 04:10:09 Loaded updated app /home/noxz/.config/obsidian/obsidian-1.14.5.asar
+2026-10-24 04:10:09 Checking for update using Github
+2026-10-24 04:10:10 Success.
+2026-10-24 04:10:10 Latest version is 1.14.5
+2026-10-24 04:10:10 App is up to date.
+2026-11-09 13:19:13 Loaded updated app /home/noxz/.config/obsidian/obsidian-1.14.5.asar
+2026-11-09 13:19:13 Checking for update using Github
+2026-11-09 13:19:13 Success.
+2026-11-09 13:19:13 Latest version is 1.15.0
+2026-11-09 13:19:13 Downloading update from https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.0/obsidian-1.15.0.asar.gz
+2026-11-09 13:19:19 Verifying hash & signature. Size= 8528283
+2026-11-09 13:19:19 Saving file
+2026-11-09 13:19:20 Update complete.
+2026-11-09 14:19:13 Checking for update using Github
+2026-11-09 14:21:28 Success.
+2026-11-09 14:21:28 Latest version is 1.15.0
+2026-11-09 14:21:28 An update is already downloaded.
+2026-11-20 13:46:14 Loaded updated app /home/noxz/.config/obsidian/obsidian-1.15.0.asar
+2026-11-20 13:46:14 Checking for update using Github
+2026-11-20 13:46:14 Success.
+2026-11-20 13:46:14 Latest version is 1.15.1
+2026-11-20 13:46:14 Downloading update from https://github.com/obsidianmd/obsidian-releases/releases/download/v1.15.1/obsidian-1.15.1.asar.gz
+2026-11-20 13:46:16 Verifying hash & signature. Size= 8562390
+2026-11-20 13:46:16 Saving file
+2026-11-20 13:46:16 Update complete.
+2026-11-21 19:24:47 Loaded updated app /home/noxz/.config/obsidian/obsidian-1.15.1.asar
+2026-11-21 19:24:47 Checking for update using Github
+2026-11-21 19:24:47 Success.
+2026-11-21 19:24:47 Latest version is 1.15.1
+2026-11-21 19:24:47 App is up to date.

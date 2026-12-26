@@ -1,0 +1,30 @@
+{
+	"id": "job_mvn1uu7y_cf694c9a",
+	"kind": "visual",
+	"chatId": "chat_mvlwpmbz_f83b3b50",
+	"toolCallId": "call_2784315fa8054b549a8d2262",
+	"status": "done",
+	"activity": "delivered",
+	"createdAt": "2026-10-24T23:48:23.038Z",
+	"updatedAt": "2026-10-25T16:02:26.080Z",
+	"usage": {
+		"model": "openrouter:google/gemini-2.5-flash-lite",
+		"inputTokens": 4227,
+		"outputTokens": 41353,
+		"cacheReadTokens": 649,
+		"cacheWriteTokens": 0,
+		"reasoningTokens": 39635,
+		"steps": 3,
+		"lastStep": {
+			"inputTokens": 2797,
+			"outputTokens": 15147,
+			"cacheReadTokens": 649,
+			"cacheWriteTokens": 0,
+			"reasoningTokens": 15058
+		}
+	},
+	"result": {
+		"svg": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<svg width=\"820\" height=\"520\" viewBox=\"0 0 820 520\" xmlns=\"http://www.w3.org/2000/svg\">\n  <!-- Background and Medio 2 -->\n  <rect x=\"0\" y=\"0\" width=\"820\" height=\"520\" fill=\"white\"/>\n  <rect x=\"0\" y=\"340\" width=\"820\" height=\"180\" fill=\"lightgrey\"/>\n  <text x=\"10\" y=\"355\" font-family=\"sans-serif\" font-size=\"12\" fill=\"black\">medio 2</text>\n\n  <!-- Boundary Line -->\n  <line x1=\"60\" y1=\"340\" x2=\"740\" y2=\"340\" stroke=\"black\" stroke-width=\"2\"/>\n\n  <!-- Wavefronts (Blue Accent) -->\n  <defs>\n    <marker id=\"arrowhead-wave\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"royalblue\"/>\n    </marker>\n  </defs>\n  <line x1=\"200\" y1=\"340\" x2=\"360.7\" y2=\"531.5\" stroke=\"royalblue\" stroke-width=\"2\" marker-end=\"url(#arrowhead-wave)\"/>\n  <line x1=\"270\" y1=\"340\" x2=\"430.7\" y2=\"531.5\" stroke=\"royalblue\" stroke-width=\"2\" marker-end=\"url(#arrowhead-wave)\"/>\n  <line x1=\"340\" y1=\"340\" x2=\"500.7\" y2=\"531.5\" stroke=\"royalblue\" stroke-width=\"2\" marker-end=\"url(#arrowhead-wave)\"/>\n\n  <!-- Points P1, P2, P3 -->\n  <circle cx=\"200\" cy=\"340\" r=\"4\" fill=\"black\"/>\n  <text x=\"190\" y=\"355\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">P₁</text>\n  <circle cx=\"270\" cy=\"340\" r=\"4\" fill=\"black\"/>\n  <text x=\"260\" y=\"355\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">P₂</text>\n  <circle cx=\"340\" cy=\"340\" r=\"4\" fill=\"black\"/>\n  <text x=\"330\" y=\"355\" font-family=\"sans-serif\" font-size=\"14\" text-anchor=\"end\">P₃</text>\n\n  <!-- Triangle and Annotations (Orange Accent) -->\n  <defs>\n    <!-- Marker for Delta X double arrow -->\n    <marker id=\"arrowhead-orange\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 0 L 10 5 L 0 10 z\" fill=\"darkorange\"/>\n    </marker>\n  </defs>\n  <!-- Triangle P1-F-P2 -->\n  <!-- F coordinates calculated as: Fx = 200 + 70*cos^2(50), Fy = 340 + 70*cos(50)*sin(50) -->\n  <polygon points=\"200,340 228.922,374.468 270,340\" fill=\"none\" stroke=\"darkorange\" stroke-width=\"1.5\" stroke-dasharray=\"4 2\"/>\n  \n  <!-- Right angle mark at F -->\n  <path d=\"M 228.922,374.468 L 228.922,366.468 L 236.922,366.468\" stroke=\"darkorange\" stroke-width=\"1.5\"/>\n\n  <!-- Labels for triangle sides -->\n  <!-- Label P1F: \"Δx·cos θ\" -->\n  <text x=\"203\" y=\"367\" font-family=\"sans-serif\" font-size=\"12\" fill=\"darkorange\" transform=\"rotate(50, 203, 367)\">Δx·cos θ</text>\n  <!-- Label FP2: \"v·Δt = Δx·sin θ\" -->\n  <text x=\"259\" y=\"369\" font-family=\"sans-serif\" font-size=\"12\" fill=\"darkorange\" transform=\"rotate(140, 259, 369)\">v·Δt = Δx·sin θ</text>\n\n  <!-- Cota delta x -->\n  <line x1=\"200\" y1=\"345\" x2=\"270\" y2=\"345\" stroke=\"darkorange\" stroke-width=\"1.5\" marker-start=\"url(#arrowhead-orange)\" marker-end=\"url(#arrowhead-orange)\"/>\n  <text x=\"235\" y=\"355\" font-family=\"sans-serif\" font-size=\"12\" fill=\"darkorange\">Δx</text>\n\n  <!-- Angle arc theta -->\n  <!-- Arc from (200+r, 340) to (200+r*cos50, 340+r*sin50) -->\n  <path d=\"M 220,340 A 20,20 0 0 1 212.86,355.32\" stroke=\"darkorange\" stroke-width=\"1.5\" fill=\"none\"/>\n  <!-- Label theta -->\n  <text x=\"214\" y=\"346\" font-family=\"sans-serif\" font-size=\"12\" fill=\"darkorange\">θ</text>\n\n  <!-- Title -->\n  <text x=\"410\" y=\"30\" font-family=\"sans-serif\" font-size=\"18\" text-anchor=\"middle\">El punto de contacto se desliza por la frontera</text>\n\n  <!-- Footnote -->\n  <text x=\"410\" y=\"510\" font-family=\"sans-serif\" font-size=\"12\" text-anchor=\"middle\">Δx/Δt = v / sin θ → la velocidad de barrido es la misma en los dos medios</text>\n</svg>\n",
+		"notes": "This figure visually represents how the contact point of a wavefront slides along a boundary. It demonstrates the geometric relationships between the distance `Δx` along the boundary, the angle `θ` the wavefront makes with the boundary, and the components of motion. The triangle's sides, labeled `Δx·cos θ` and `v·Δt = Δx·sin θ`, correspond to legs of a right triangle where `Δx` is the hypotenuse along the boundary, `θ` is the angle at the contact point (P₁), and the right angle is at F. The wavefronts are shown propagating into the second medium."
+	}
+}

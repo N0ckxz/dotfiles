@@ -1,0 +1,21 @@
+<application>
+  <component name="DimensionService">
+    <size key="GridCell.Tab.0.left.0.0.2560.1440@144dpi" width="2428" height="388" />
+    <size key="GridCell.Tab.0.center.0.0.2560.1440@144dpi" width="2428" height="388" />
+    <size key="GridCell.Tab.0.right.0.0.2560.1440@144dpi" width="2428" height="388" />
+    <size key="GridCell.Tab.0.bottom.0.0.2560.1440@144dpi" width="2428" height="388" />
+    <size key="GridCell.Tab.0.left.2560.0.2954.1662@144dpi" width="2786" height="452" />
+    <size key="GridCell.Tab.0.center.2560.0.2954.1662@144dpi" width="2786" height="452" />
+    <size key="GridCell.Tab.0.right.2560.0.2954.1662@144dpi" width="2786" height="452" />
+    <size key="GridCell.Tab.0.bottom.2560.0.2954.1662@144dpi" width="2786" height="452" />
+  </component>
+  <component name="WindowManager">
+    <frame x="1280" y="0" width="723" height="791" />
+  </component>
+  <component name="WindowStateApplicationService">
+    <state x="0" y="0" key="UniversalFileChooserDialog" timestamp="1791532249218">
+      <screen x="0" y="0" width="1280" height="720" />
+    </state>
+    <state x="0" y="0" key="UniversalFileChooserDialog/0.0.1280.720" timestamp="1791532249218" />
+  </component>
+</application>

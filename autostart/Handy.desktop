@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Handy
+Comment=Handystartup script
+Exec=/home/noxz/AppImages/Handy_0.9.8_amd64.AppImage 
+StartupNotify=false
+Terminal=false

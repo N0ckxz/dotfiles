@@ -1,0 +1,123 @@
+{
+	"id": "job_mwf4c9ok_b9e3890e",
+	"kind": "pdf",
+	"chatId": "chat_mvlwpmbz_f83b3b50",
+	"toolCallId": "chatcmpl-tool-a2443b4328e80e85",
+	"input": {
+		"path": "Documents/College/05 - Fisica Optica y Acustica/Clase 17 - Polarización.pdf",
+		"question": "Resume esta presentación de Polarización: conceptos, fórmulas (Ley de Malus, etc.) y los enunciados completos de los ejercicios/problemas que incluye. Es para preparar un parcial."
+	},
+	"status": "done",
+	"activity": "finished",
+	"createdAt": "2026-11-13T15:15:28.388Z",
+	"updatedAt": "2026-11-13T15:25:35.865Z",
+	"usage": {
+		"model": "openrouter:z-ai/glm-5.3-flash",
+		"inputTokens": 11780,
+		"outputTokens": 2053,
+		"cacheReadTokens": 5120,
+		"cacheWriteTokens": 0,
+		"reasoningTokens": 754,
+		"cacheWrite1hTokens": 0,
+		"steps": 5,
+		"calls": [
+			{
+				"inputTokens": 1085,
+				"outputTokens": 6,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 1413,
+				"outputTokens": 70,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 40
+			},
+			{
+				"inputTokens": 3668,
+				"outputTokens": 130,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 39
+			},
+			{
+				"inputTokens": 5160,
+				"outputTokens": 110,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 50
+			},
+			{
+				"inputTokens": 454,
+				"outputTokens": 1737,
+				"cacheReadTokens": 5120,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 625
+			}
+		],
+		"lastStep": {
+			"inputTokens": 454,
+			"outputTokens": 1737,
+			"cacheReadTokens": 5120,
+			"cacheWriteTokens": 0,
+			"cacheWrite1hTokens": 0,
+			"reasoningTokens": 625
+		}
+	},
+	"result": {
+		"path": "/home/noxz/Documents/College/05 - Fisica Optica y Acustica/Clase 17 - Polarización.pdf",
+		"question": "Resume esta presentación de Polarización: conceptos, fórmulas (Ley de Malus, etc.) y los enunciados completos de los ejercicios/problemas que incluye. Es para preparar un parcial.",
+		"brief": "Resumen — Clase 17: Polarización (Semana 14, Física Óptica y Acústica — Jorge Villa H)\n\n**Conceptos clave**\n- Las ondas electromagnéticas no requieren medio material; E y B oscilan perpendicular entre sí y a la propagación, con E = E_max cos(kx − ωt), B = B_max cos(kx − ωt) (p. 3, 4).\n- Luz no polarizada: la dirección de oscilación del campo eléctrico cambia aleatoriamente en el plano transversal. Luz polarizada (linealmente): el campo eléctrico oscila siempre sobre una misma línea transversal, llamada plano de polarización (p. 5).\n- La polarización es el atributo por el cual las ondas adoptan una dirección definida; el eje del filtro polarizador dicta qué onda \"sobrevive\" (p. 6).\n- Un polarizador dicroico (lámina Polaroid) absorbe la componente paralela a su eje y transmite la perpendicular; si la luz incidente es no polarizada, un polarizador ideal transmite la mitad de su intensidad: **I₁ = I₀/2** (p. 9).\n\n**Fórmulas**\n- Intensidad (vector de Poynting promedio): I = S_med = (1/T)∫₀ᵀ S dt = (1/T)∫₀ᵀ (1/μ₀)(E × B) dt; para ondas planas sinusoidales: I = E_max·B_max/(2μ₀), con B = E/c (p. 8).\n- **Ley de Malus**: I = I₀ cos²θ, donde θ es el ángulo entre los ejes de los polarizadores (p. 9).\n- **Ángulo de Brewster**: ángulo de incidencia en el que la componente p de la luz reflejada desaparece (reflejo totalmente polarizado). Aplicando Snell: sen θB / sen(90° − θB) = cos θB → **tan θB = n₂/n₁** (Ley de Brewster) (p. 12).\n- **Polarización por dispersión/birrefringencia**: materiales que desdoblan un rayo incidente en dos rayos linealmente polarizados perpendiculares entre sí, como si tuvieran dos índices de refracción (p. 14).\n\n**Enunciados completos de los ejercicios**\n- *Ejercicio 1 (p. 10)*: \"Una fuente emite luz no polarizada de intensidad I_inc = 800 W/m². La luz atraviesa dos polarizadores ideales cuyos ejes forman un ángulo de 60°. Determinar la intensidad transmitida.\" (Solución: I = (800/2)·cos²60° = 100 W/m².)\n- *Ejercicio 2 (p. 13)*: \"Un haz de luz no polarizada viaja desde el aire hacia una superficie de vidrio cuyo índice es n = 1,5. Determine el ángulo de Brewster.\" (Solución: tan θB = 1,5 → θB ≈ 56,3°.)\n- *Ejercicio 35 (p. 17)*: \"Una luz polarizada en un plano incide sobre un disco polarizador simple con la dirección de E₀ paralela a la dirección del eje de transmisión. El disco polarizador gira mediante un ángulo φ, la intensidad del rayo transmitido se ve reducida en un factor de (a) 3,00 (b) 5,00 (c) 10,0.\"\n- *Ejercicio 36 (p. 17)*: \"El ángulo de incidencia de un rayo de luz sobre una superficie [circuitante] continuamente variable. Se determina que el rayo reflejado es un rayo totalmente polarizado cuando el ángulo de incidencia es de 48°. ¿Cuál es el índice de refracción del material reflujante?\" (Solución: n = tan 48° ≈ 1,11.)\n- *Ejercicio 37 (p. 17)*: \"El ángulo crítico para la reflexión interna total para el vidrio rodeado por aire es de 34,4°. Calcule su ángulo de polarización.\"\n\n**Aplicaciones mencionadas**: microscopía de luz polarizada para examinar la orientación de fibras de colágeno (caracterización biomecánica de tejidos) (p. 15), y reducción de reflejos / pantallas LCD con cristales líquidos y filtros polarizadores (p. 16).\n\nPages consulted: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18",
+		"pagesRead": [
+			1,
+			2,
+			3,
+			4,
+			5,
+			6,
+			7,
+			8,
+			9,
+			10,
+			11,
+			12,
+			13,
+			14,
+			15,
+			16,
+			17,
+			18
+		],
+		"pagesConsulted": [
+			1,
+			2,
+			3,
+			4,
+			5,
+			6,
+			7,
+			8,
+			9,
+			10,
+			11,
+			12,
+			13,
+			14,
+			15,
+			16,
+			17,
+			18
+		]
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

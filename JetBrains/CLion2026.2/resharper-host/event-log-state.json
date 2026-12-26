@@ -1,0 +1,29 @@
+﻿{
+  "update": {
+    "FUS": 639297506760000000
+  },
+  "dict_list_update": {
+    "FUS": 639294914450000000
+  },
+  "dict_update": {
+    "FUS": {
+      "composer_packages.ndjson": 639293186340000000,
+      "crate_names.ndjson": 639294914450000000,
+      "dotnet_technologies.ndjson": 638820542790000000,
+      "grazie_rule_ids.ndjson": 638820542790000000,
+      "grazie_rule_long_ids.ndjson": 638979398970000000,
+      "ktor_feature_ids.ndjson": 639190335480000000,
+      "look_and_feel.ndjson": 638820542790000000,
+      "npm_packages.ndjson": 639268958540000000,
+      "python_packages.ndjson": 639294914450000000,
+      "rust_known_paths.ndjson": 639294914450000000
+    }
+  },
+  "options": {
+    "FUS": {
+      "groupDataThreshold": "10000",
+      "dataThreshold": "15000",
+      "groupAlertThreshold": "6000"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+	"id": "job_mwmhikvy_5a632113",
+	"kind": "pdf",
+	"chatId": "chat_mvrf5qd4_dc258057",
+	"toolCallId": "call_776f0723c07543ebb4a51d81",
+	"input": {
+		"path": "Documents/College/04 - Cálculo/Preparcial Tercer corte Calculo Diferencial MEC A.pdf",
+		"question": "Extrae el enunciado EXACTO de cada ejercicio de este examen (fórmulas tal cual, datos numéricos, incisos a/b/c). Para cada uno indica qué pide y qué tema evalúa (Rolle, TVM, graficar con primera/segunda derivada, optimización, razones de cambio, L'Hôpital, antiderivadas, continuidad/diferenciabilidad). Indica el número total de ejercicios y cualquier instrucción general. Prepara a un alumno para este examen en las próximas horas, así que necesito los enunciados literales y todos los incisos."
+	},
+	"status": "done",
+	"activity": "finished",
+	"createdAt": "2026-11-18T18:58:41.086Z",
+	"updatedAt": "2026-11-18T19:18:24.668Z",
+	"usage": {
+		"model": "openrouter:z-ai/glm-5.3-flash",
+		"inputTokens": 7706,
+		"outputTokens": 1779,
+		"cacheReadTokens": 1024,
+		"cacheWriteTokens": 0,
+		"reasoningTokens": 78,
+		"cacheWrite1hTokens": 0,
+		"steps": 3,
+		"calls": [
+			{
+				"inputTokens": 1174,
+				"outputTokens": 6,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 1
+			},
+			{
+				"inputTokens": 224,
+				"outputTokens": 40,
+				"cacheReadTokens": 1024,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 13
+			},
+			{
+				"inputTokens": 6308,
+				"outputTokens": 1733,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 64
+			}
+		],
+		"lastStep": {
+			"inputTokens": 6308,
+			"outputTokens": 1733,
+			"cacheReadTokens": 0,
+			"cacheWriteTokens": 0,
+			"cacheWrite1hTokens": 0,
+			"reasoningTokens": 64
+		}
+	},
+	"result": {
+		"path": "/home/noxz/Documents/College/04 - Cálculo/Preparcial Tercer corte Calculo Diferencial MEC A.pdf",
+		"question": "Extrae el enunciado EXACTO de cada ejercicio de este examen (fórmulas tal cual, datos numéricos, incisos a/b/c). Para cada uno indica qué pide y qué tema evalúa (Rolle, TVM, graficar con primera/segunda derivada, optimización, razones de cambio, L'Hôpital, antiderivadas, continuidad/diferenciabilidad). Indica el número total de ejercicios y cualquier instrucción general. Prepara a un alumno para este examen en las próximas horas, así que necesito los enunciados literales y todos los incisos.",
+		"brief": "## Brief del Pre-Parcial Tercer Corte – Cálculo Diferencial (UMNG)\n\n**Documento:** 1 página, examen completo. **Total: 8 ejercicios** (algunos con incisos a/b/c/d → ~14 apartes). Sin instrucciones generales más allá del encabezado: Profesor(a): Marli Yohana Vargas Caro; campos para Programa, Fecha, Nombre y Código. Todos los enunciados están en español; las respuestas deben verificar hipótesis, no solo calcular.\n\n**Ejercicio 1 – Rolle (p. 1)**\nEnunciado exacto: *\"Sea la función f(x) = x³ − 4x. Verifica que cumple las hipótesis del Teorema de Rolle en el intervalo [−2, 0] y encuentra el valor c que garantiza el teorema.\"*\nPide: verificar continuidad en [−2,0], derivabilidad en (−2,0), f(−2)=f(0)=0, y hallar c con f′(c)=0.\n\n**Ejercicio 2 – Teorema del Valor Medio + secante/tangente + gráfica (p. 1)**\nEnunciado exacto: *\"Dada la función f(x) = x² − 2x + 3 en el intervalo [1, 5]\"*, con incisos:\n- **a.** \"Verifique que la función satisface las hipótesis del teorema del valor medio en el intervalo.\"\n- **b.** \"Encuentre todos los números c que satisfacen la conclusión del teorema del valor medio.\"\n- **c.** \"Hallar la ecuación de la recta secante y la recta tangente.\"\n- **d.** \"Trace la gráfica de la función, la recta secante y la recta tangente ¿Son paralelas la recta secante y la tangente?\"\nTema: hipótesis y conclusión del TVM, ecuaciones de rectas, interpretación geométrica (f′(c) = pendiente de la secante).\n\n**Ejercicio 3 – Límites con L'Hôpital (p. 1)**\nEnunciado exacto: *\"Encuentre el límite. Utilice la regla de L'Hôpital\"*:\n- **a.** lim(x→0) (eˣ − 1 − x)/x³\n- **b.** lim(x→2) (x³ − 8)/(x² + x − 6)\n- **c.** lim(x→0) (2 − cos(2x))/x²\nTema: formas indeterminadas 0/0, aplicar L'Hôpital (repetidamente si hace falta); el c puede requerir dos aplicaciones.\n\n**Ejercicio 4 – Optimización: minimizar tiempo (razones de cambio relacionado) (p. 1)**\nEnunciado exacto: *\"Una mujer ubicada en el punto P de una isla desea llegar a una población situada en el punto S de una playa recta en tierra firme. El punto P está a 6 millas del punto más cercano Q sobre la playa, y la población en S está a 12 millas de Q. Si la mujer rema en bote a 4 mi/h hasta un punto R de la playa y luego camina el resto del camino hasta S a 5 mi/h, determine dónde debe desembarcar para minimizar el tiempo total de viaje.\"*\nDatos clave: PQ = 6 mi, QS = 12 mi, v_remo = 4 mi/h, v_camino = 5 mi/h. Problema clásico de minimizar T(x) = √(36+x²)/4 + (12−x)/5.\n\n**Ejercicio 5 – Antiderivadas (p. 1)**\nEnunciado exacto: *\"Encuentre la antiderivada más general de la función. (Compruebe su respuesta mediante la derivación.)\"*\n- **a.** f(x) = ⁴√(x³) + 2/√x\n- **b.** f(x) = x²√x + ³√x\nTema: integración indefinida, regla de potencias con raíces escritas como exponentes fraccionarios; incluir + C.\n\n**Ejercicio 6 – Optimización: costo de contenedor sin tapa (p. 1)**\nEnunciado exacto: *\"Un contenedor rectangular de almacenamiento sin tapa ha de tener un volumen de 12 m³. La longitud de su base es el triple del ancho. El material para la base cuesta $15.000 por metro cuadrado y el material para los costados cuesta $8.000 por metro cuadrado.\"*\n- **a.** \"Realice una representación gráfica.\"\n- **b.** \"Encuentre el costo de los materiales que hagan más barato el contenedor.\"\nTema: optimización con restricción de volumen (V = 3x²h = 12), función costo, costo base $15.000/m², costados $8.000/m².\n\n**Ejercicio 7 – Gráfica con primera y segunda derivada (p. 1)**\nEnunciado exacto: *\"Dada la función f(x) = x⁴ − 8x² + 5\"*:\n- **a.** \"Encuentra los puntos críticos y determina los intervalos de crecimiento y decrecimiento\"\n- **b.** \"Determina si la función tiene máximos y mínimos locales.\"\n- **c.** \"Determina concavidad y puntos de inflexión. Realiza un bosquejo de la gráfica\"\nTema: análisis completo de curva: f′ para críticos/monotonía/extremos locales, f″ para concavidad/inflexión, bosquejo.\n\n**Ejercicio 8 – Optimización: caja cerrada de base cuadrada (p. 1)**\nEnunciado exacto: *\"Se desea construir una caja cerrada (con tapa) de base cuadrada con un volumen de 16 m³. El material para la tapa y la base cuesta $6.000 por metro cuadrado, mientras que el de los lados cuesta $4.000 por metro cuadrado.\"*\n- **a.** \"Realice una representación gráfica. Encuentre las dimensiones que minimizan el costo total de los materiales.\"\nTema: optimización con restricción (x²h = 16), costo tapa+base $6.000/m², lados $4.000/m².\n\n**Preparación sugerida para las próximas horas (según lo que evalúa el examen):** dominar verificación de hipótesis de Rolle y TVM (1-2), L'Hôpital con formas 0/0 incluida versión trigonométrica (3c), plantear funciones objetivo de tiempo y costo con restricciones (4, 6, 8 — salen 3 problemas de optimización), antiderivadas con regla de potencias (5), y el análisis completo f′/f″ con bosquejo (7). Nota: los ejercicios 1 y 5a están numerados con \"Verifica/Encuentre\" (tuteo) mientras 2, 3 y 6 usan \"Verifique/Encuentre\" (usted) — no cambiará lo que se evalúa.\n\nPáginas consultadas: 1",
+		"pagesRead": [
+			1
+		],
+		"pagesConsulted": [
+			1
+		]
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

@@ -1,0 +1,5 @@
+#xfce4-terminal-notebook vte-terminal {
+    padding: 13px;
+}
+
+@import url("noctalia.css");

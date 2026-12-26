@@ -1,0 +1,71 @@
+{
+	"id": "job_mw1ixocg_9201b9d4",
+	"kind": "visual",
+	"chatId": "chat_mvlwpmbz_f83b3b50",
+	"toolCallId": "call-27923859-e9f4-4fdb-a52d-4a417e74a4db",
+	"input": {
+		"brief": "Diagrama esquemático simple, 900x520, fondo blanco. Geometría de la doble rendija de Young.\n\n- Barrera vertical delgada (gris oscuro) a la izquierda, con dos rendijas marcadas como puntos negros: S1 arriba, S2 abajo. Flecha doble vertical entre ambas etiquetada \"d\".\n- Línea discontinua horizontal desde el punto medio entre S1 y S2 hacia la derecha, etiquetada \"eje central\".\n- Línea vertical gruesa a la derecha, etiquetada \"pantalla\".\n- Punto negro grande sobre la pantalla por encima del eje, etiquetado \"P\".\n- Recta fina S1–P y recta fina S2–P.\n- Arco de ángulo pequeño junto a la barrera entre el eje central y la recta hacia P, etiquetado \"θ\".\n- Desde S2, perpendicular que corta a la recta S1–P en el punto \"A\" (ángulo recto marcado en A).\n- Segmento A–S1 en azul grueso, etiquetado \"Δx = d·sen θ\".\n- Nota abajo: \"L >> d\".\n\nEstilo pizarra, líneas negras finas, sin adornos. Etiquetas en español, sans-serif."
+	},
+	"status": "error",
+	"activity": "failed",
+	"createdAt": "2026-11-04T02:55:15.328Z",
+	"updatedAt": "2026-11-04T03:09:14.169Z",
+	"usage": {
+		"model": "openrouter:google/gemini-2.5-flash-lite",
+		"inputTokens": 4069,
+		"outputTokens": 30113,
+		"cacheReadTokens": 0,
+		"cacheWriteTokens": 0,
+		"reasoningTokens": 27191,
+		"cacheWrite1hTokens": 0,
+		"steps": 4,
+		"calls": [
+			{
+				"inputTokens": 1169,
+				"outputTokens": 17162,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 15795
+			},
+			{
+				"inputTokens": 0,
+				"outputTokens": 0,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0
+			},
+			{
+				"inputTokens": 2900,
+				"outputTokens": 12951,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 11396
+			},
+			{
+				"inputTokens": 0,
+				"outputTokens": 0,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0
+			}
+		],
+		"lastStep": {
+			"inputTokens": 0,
+			"outputTokens": 0,
+			"cacheReadTokens": 0,
+			"cacheWriteTokens": 0,
+			"cacheWrite1hTokens": 0
+		}
+	},
+	"error": "FAILED: the maker crashed — Provider finish_reason: error",
+	"result": {
+		"svg": "",
+		"notes": "FAILED: the maker crashed — Provider finish_reason: error"
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profile>
+ <version>LibreOffice v1</version>
+ <device>
+  <type>opencl</type>
+  <name>NVIDIA T1200 Laptop GPU</name>
+  <driver>615.78.08</driver>
+  <time>37619</time>
+  <errors>false</errors>
+ </device>
+ <device>
+  <type>native</type>
+  <time>4028928</time>
+  <errors>false</errors>
+ </device>
+</profile>

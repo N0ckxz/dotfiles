@@ -1,0 +1,41 @@
+# Configuration for flavours
+shell = "bash -c '{}'"
+
+# WAYBAR
+[[items]]
+file = "~/.config/waybar/colors.css"
+template = "css-variables"
+subtemplate = "css-variables"
+rewrite = true
+hook = "killall -SIGUSR2 waybar"
+
+# ANYRUN
+[[items]]
+file = "~/.config/anyrun/colors.css"
+template = "css-variables"
+subtemplate = "css-variables"
+rewrite = true
+
+# KITTY
+[[items]]
+file = "~/.config/kitty/flavours.conf"
+template = "kitty"
+subtemplate = "default"
+rewrite = true
+hook = "killall -SIGUSR1 kitty"
+
+# NVCHAD
+[[items]]
+file = "~/.config/nvim/lua/themes/flavours_theme.lua"
+template = "nvchad"
+subtemplate = "default"
+rewrite = true
+
+# NIRI
+[[items]]
+file = "~/.config/niri/config.kdl"
+template = "niri"
+subtemplate = "default"
+rewrite = false
+start = "// Start flavours"
+end = "// End flavours"

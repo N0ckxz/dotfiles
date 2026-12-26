@@ -1,0 +1,101 @@
+{
+	"id": "job_mw1ixocs_f5583f5f",
+	"kind": "visual",
+	"chatId": "chat_mvlwpmbz_f83b3b50",
+	"toolCallId": "call-322f530f-43d4-410a-8933-68796e0952b8",
+	"input": {
+		"brief": "Diagrama esquemático del montaje de doble rendija, 900x560, fondo blanco.\n\n- Barrera vertical delgada gris a la izquierda con dos rendijas (puntos negros), etiquetadas S1 y S2, con flecha doble vertical \"d\".\n- Eje central: línea discontinua horizontal desde la barrera hasta la pantalla.\n- Pantalla: banda vertical clara a la derecha, etiquetada \"pantalla\".\n- Flecha horizontal doble bajo el eje, etiquetada \"L\".\n- Sobre la pantalla, franjas verticales alternadas: una banda amarilla clara centrada en el eje (etiqueta \"máximo central m=0\"), luego a cada lado: oscura, brillante, oscura; las exteriores algo menos brillantes.\n- Llave vertical a la derecha midiendo del eje al primer máximo superior, etiquetada \"y₁\".\n- Flecha vertical corta midiendo la distancia entre dos máximos consecutivos, etiquetada \"Δy\".\n- Etiquetas \"m=1\" y \"m=2\" en los máximos superiores, \"m=-1\" y \"m=-2\" en los inferiores.\n\nEstilo pizarra, limpio, sin adornos. Español, sans-serif."
+	},
+	"status": "done",
+	"activity": "finished",
+	"createdAt": "2026-11-04T02:55:15.340Z",
+	"updatedAt": "2026-11-04T03:09:14.168Z",
+	"usage": {
+		"model": "openrouter:google/gemini-2.5-flash-lite",
+		"inputTokens": 22119,
+		"outputTokens": 30559,
+		"cacheReadTokens": 9108,
+		"cacheWriteTokens": 0,
+		"reasoningTokens": 26603,
+		"cacheWrite1hTokens": 0,
+		"steps": 8,
+		"calls": [
+			{
+				"inputTokens": 1163,
+				"outputTokens": 13675,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 11821
+			},
+			{
+				"inputTokens": 13900,
+				"outputTokens": 10,
+				"cacheReadTokens": 996,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 3395,
+				"outputTokens": 7403,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 5472
+			},
+			{
+				"inputTokens": 0,
+				"outputTokens": 0,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0
+			},
+			{
+				"inputTokens": 2539,
+				"outputTokens": 8071,
+				"cacheReadTokens": 3134,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 8000
+			},
+			{
+				"inputTokens": 0,
+				"outputTokens": 0,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0
+			},
+			{
+				"inputTokens": 1122,
+				"outputTokens": 1400,
+				"cacheReadTokens": 4978,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 1310
+			},
+			{
+				"inputTokens": 0,
+				"outputTokens": 0,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 0,
+				"cacheWrite1hTokens": 0
+			}
+		],
+		"lastStep": {
+			"inputTokens": 0,
+			"outputTokens": 0,
+			"cacheReadTokens": 0,
+			"cacheWriteTokens": 0,
+			"cacheWrite1hTokens": 0
+		}
+	},
+	"result": {
+		"svg": "\n<svg width=\"900\" height=\"560\" xmlns=\"http://www.w3.org/2000/svg\">\n  <rect width=\"900\" height=\"560\" fill=\"white\"/>\n\n  <!-- Barrier -->\n  <line x1=\"50\" y1=\"50\" x2=\"50\" y2=\"510\" stroke=\"gray\" stroke-width=\"5\"/>\n\n  <!-- Slits -->\n  <circle cx=\"50\" cy=\"260\" r=\"5\" fill=\"black\"/>\n  <circle cx=\"50\" cy=\"300\" r=\"5\" fill=\"black\"/>\n\n  <!-- Slit Labels -->\n  <text x=\"30\" y=\"260\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"black\">S1</text>\n  <text x=\"30\" y=\"300\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"black\">S2</text>\n\n  <!-- 'd' separation arrow -->\n  <line x1=\"70\" y1=\"240\" x2=\"70\" y2=\"320\" stroke=\"black\" stroke-width=\"1\"/>\n  <polygon points=\"70,240 65,245 75,245\" fill=\"black\"/>\n  <polygon points=\"70,320 65,315 75,315\" fill=\"black\"/>\n  <text x=\"80\" y=\"280\" font-family=\"sans-serif\" font-size=\"16\" fill=\"black\">d</text>\n\n  <!-- Central axis -->\n  <line x1=\"50\" y1=\"280\" x2=\"850\" y2=\"280\" stroke=\"black\" stroke-dasharray=\"5,5\" stroke-width=\"2\"/>\n\n  <!-- Screen line -->\n  <line x1=\"850\" y1=\"50\" x2=\"850\" y2=\"510\" stroke=\"lightgray\" stroke-width=\"5\"/>\n  <!-- Screen Label -->\n  <text x=\"845\" y=\"200\" font-family=\"sans-serif\" font-size=\"20\" fill=\"black\">pantalla</text>\n\n  <!-- 'L' distance arrow -->\n  <line x1=\"150\" y1=\"350\" x2=\"750\" y2=\"350\" stroke=\"black\" stroke-width=\"2\"/>\n  <polygon points=\"750,350 745,345 745,355\" fill=\"black\"/>\n  <polygon points=\"150,350 155,345 155,355\" fill=\"black\"/>\n  <text x=\"450\" y=\"370\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"middle\" fill=\"black\">L</text>\n\n  <!-- Interference Pattern Bands -->\n  <!-- m=2 bright (outer, less bright) -->\n  <line x1=\"850\" y1=\"80\" x2=\"860\" y2=\"80\" stroke=\"#C0C0C0\" stroke-width=\"20\"/>\n  <!-- Dark band -->\n  <line x1=\"850\" y1=\"130\" x2=\"860\" y2=\"130\" stroke=\"#404040\" stroke-width=\"80\"/>\n  <!-- m=1 bright (inner) -->\n  <line x1=\"850\" y1=\"180\" x2=\"860\" y2=\"180\" stroke=\"#E0E0E0\" stroke-width=\"20\"/>\n  <!-- Dark band -->\n  <line x1=\"850\" y1=\"227.5\" x2=\"860\" y2=\"227.5\" stroke=\"#404040\" stroke-width=\"75\"/>\n  <!-- m=0 yellow -->\n  <line x1=\"850\" y1=\"280\" x2=\"860\" y2=\"280\" stroke=\"#FFFF00\" stroke-width=\"30\"/>\n  <!-- Dark band -->\n  <line x1=\"850\" y1=\"332.5\" x2=\"860\" y2=\"332.5\" stroke=\"#404040\" stroke-width=\"75\"/>\n  <!-- m=-1 bright (inner) -->\n  <line x1=\"850\" y1=\"380\" x2=\"860\" y2=\"380\" stroke=\"#E0E0E0\" stroke-width=\"20\"/>\n  <!-- Dark band -->\n  <line x1=\"850\" y1=\"430\" x2=\"860\" y2=\"430\" stroke=\"#404040\" stroke-width=\"80\"/>\n  <!-- m=-2 bright (outer, less bright) -->\n  <line x1=\"850\" y1=\"480\" x2=\"860\" y2=\"480\" stroke=\"#C0C0C0\" stroke-width=\"20\"/>\n\n  <!-- Measurement indicators -->\n  <!-- 'y1' bracket -->\n  <line x1=\"890\" y1=\"180\" x2=\"890\" y2=\"280\" stroke=\"black\" stroke-width=\"2\"/>\n  <line x1=\"880\" y1=\"180\" x2=\"890\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/>\n  <line x1=\"880\" y1=\"280\" x2=\"890\" y2=\"280\" stroke=\"black\" stroke-width=\"2\"/>\n  <text x=\"870\" y=\"230\" font-family=\"sans-serif\" font-size=\"20\" text-anchor=\"end\" fill=\"black\">y₁</text>\n\n  <!-- 'Δy' arrow -->\n  <line x1=\"900\" y1=\"80\" x2=\"900\" y2=\"180\" stroke=\"black\" stroke-width=\"2\"/>\n  <polygon points=\"900,80 895,85 905,85\" fill=\"black\"/>\n  <polygon points=\"900,180 895,175 905,175\" fill=\"black\"/>\n  <text x=\"910\" y=\"130\" font-family=\"sans-serif\" font-size=\"20\" fill=\"black\">Δy</text>\n\n  <!-- Maxima labels -->\n  <text x=\"800\" y=\"250\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"black\">máximo central m=0</text>\n  <text x=\"800\" y=\"180\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"black\">m=1</text>\n  <text x=\"800\" y=\"80\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"black\">m=2</text>\n  <text x=\"800\" y=\"380\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"black\">m=-1</text>\n  <text x=\"800\" y=\"480\" font-family=\"sans-serif\" font-size=\"16\" text-anchor=\"end\" fill=\"black\">m=-2</text>\n\n</svg>\n",
+		"notes": "Iteration limit reached — delivering the last verified SVG."
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}
